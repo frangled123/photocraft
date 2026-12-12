@@ -1423,3 +1423,5 @@ mod shape_stroke_width_alert_title_tests;
 mod view_menu_no_document_tests;
 
 pub mod branding;
+#[cfg(any(target_os = "macos", test))]
+mod macos_ui_fonts;

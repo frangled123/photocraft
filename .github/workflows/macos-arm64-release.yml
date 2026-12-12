@@ -74,6 +74,7 @@ jobs:
           cargo fmt --all -- --check 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
           cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib i18n:: 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
           cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib brand 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
+          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib macos_interface_fonts -- --nocapture 2>&1 | tee -a "$RUNNER_TEMP/fork-public-interface-fonts.log"
           cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib native_menu:: 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
       - name: Build thin ARM application and CLI, with ad-hoc signatures
         id: build
