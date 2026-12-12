@@ -1,0 +1,188 @@
+fork-public-build.log
+   Compiling tokio-util v0.7.20
+   Compiling photocraft-engine v0.24.9 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling photocraft-gpu v0.24.9 (/Users/runner/work/photocraft/photocraft/crates/gpu)
+   Compiling pastey v0.2.3
+   Compiling accesskit_winit v0.34.2
+   Compiling clap v4.6.7
+   Compiling arboard v3.7.0
+   Compiling egui-wgpu v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling egui-winit v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling photocraft-automation v0.24.9 (/Users/runner/work/photocraft/photocraft/crates/automation)
+   Compiling photocraft-cli v0.24.9 (/Users/runner/work/photocraft/photocraft/apps/photocraft-cli)
+   Compiling photocraft-ui-egui v0.24.9 (/Users/runner/work/photocraft/photocraft/crates/ui-egui)
+   Compiling egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling eframe v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling photocraft v0.24.9 (/Users/runner/work/photocraft/photocraft/apps/photocraft)
+   Compiling block v0.1.6
+   Compiling core-graphics2 v0.6.1
+   Compiling craft-tablet v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)
+   Compiling fmv-macos-events v0.1.0
+   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)
+warning: linker stderr: ld: __eh_frame section too large (max 16MB) to encode dwarf unwind offsets in compact unwind table, performance of exception handling might be affected
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `photocraft` (bin "photocraft") generated 1 warning
+    Finished `release` profile [optimized] target(s) in 39m 23s
+warning: the following packages contain code that will be rejected by a future version of Rust: block v0.1.6
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+Non-fat file: /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/bin/photocraft is architecture: arm64
+Non-fat file: /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/bin/photocraft-cli is architecture: arm64
+==> assembling /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app
+/* com.apple.actool.compilation-results */
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/tmp.lLci5NDI7O/Assets.car
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/tmp.lLci5NDI7O/Iride.icns
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/tmp.lLci5NDI7O/icon-info.plist
+
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app/Contents/Info.plist: OK
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app/Contents/MacOS/photocraft-cli: replacing existing signature
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app/Contents/MacOS/Iride: replacing existing signature
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app: replacing existing signature
+--prepared:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/iride-package.ohFqSu/Iride.app/Contents/MacOS/photocraft-cli
+--validated:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/iride-package.ohFqSu/Iride.app/Contents/MacOS/photocraft-cli
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/Iride.app: satisfies its Designated Requirement
+==> building /Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg
+created: /Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg
+/Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg: valid on disk
+/Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg: satisfies its Designated Requirement
+--prepared:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/iride-package.ohFqSu/dmg-check/Iride.app/Contents/MacOS/photocraft-cli
+--validated:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/iride-package.ohFqSu/dmg-check/Iride.app/Contents/MacOS/photocraft-cli
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/dmg-check/Iride.app: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/dmg-check/Iride.app: satisfies its Designated Requirement
+==> building /Users/runner/work/photocraft/photocraft/dist/release/iride-cli-0.24.9-macos-aarch64.zip
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/iride-cli-0.24.9-macos-aarch64/photocraft-cli: replacing existing signature
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/iride-cli-0.24.9-macos-aarch64/photocraft-cli: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T//iride-package.ohFqSu/iride-cli-0.24.9-macos-aarch64/photocraft-cli: satisfies its Designated Requirement
+photocraft-cli 0.24.9 (65b53fe4b, 2026-12-12)
+==> done (check the artifacts as shipped with packaging/macos/verify.sh --arch aarch64)
+-rw-r--r--@ 1 runner  staff   216M Dec 12 15:16 /Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg
+-rw-r--r--  1 runner  staff    69M Dec 12 15:16 /Users/runner/work/photocraft/photocraft/dist/release/iride-cli-0.24.9-macos-aarch64.zip
+
+fork-public-inputs.log
+From https://github.com/storytold/craft-fonts
+ * branch            b076417b5880bd4154bd22f00695b1d28c6bea83 -> FETCH_HEAD
+HEAD is now at b076417 Add verified Devanagari fallback for Hindi UI text
+From https://github.com/storytold/craft-i18n
+ * branch            e56d26244bbac099bfd42e23fb12f78a4be418a7 -> FETCH_HEAD
+HEAD is now at e56d262 Merge pull request #211 from FredApps/fix/artcraft-word-feature-names-20261108
+Verified pinned inputs and 14 font files with OFL notices
+
+fork-public-interface-fonts.log
+test macos_ui_fonts::macos_interface_fonts ... ok
+---- macos_ui_fonts::macos_interface_fonts stdout ----
+zh-hans Regular ["SFNS-Regular", "Heiti SC 400", "Inter"]
+zh-hans Semibold ["SFNS-Semibold", "Heiti SC 400", "Inter-SemiBold"]
+zh-hant Regular ["SFNS-Regular", "Heiti TC 400", "Inter"]
+zh-hant Semibold ["SFNS-Semibold", "Heiti TC 400", "Inter-SemiBold"]
+en Regular ["SFNS-Regular", "Heiti SC 400", "Inter"]
+en Semibold ["SFNS-Semibold", "Heiti SC 400", "Inter-SemiBold"]
+    macos_ui_fonts::macos_interface_fonts
+
+fork-public-packages.log
+/Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg: valid on disk
+/Users/runner/work/photocraft/photocraft/dist/release/iride-0.24.9-macos-aarch64.dmg: satisfies its Designated Requirement
+expected   CRC32 $CB87263D
+/dev/disk31         	GUID_partition_scheme          	
+/dev/disk31s1       	Apple_HFS                      	/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount
+--prepared:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/photocraft-cli
+--validated:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/photocraft-cli
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app: satisfies its Designated Requirement
+--prepared:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/photocraft-cli
+--validated:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/photocraft-cli
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/Iride: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/Iride: satisfies its Designated Requirement
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/photocraft-cli: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/mount/Iride.app/Contents/MacOS/photocraft-cli: satisfies its Designated Requirement
+--prepared:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/Iride.app/Contents/MacOS/photocraft-cli
+--validated:/private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/Iride.app/Contents/MacOS/photocraft-cli
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/Iride.app: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/Iride.app: satisfies its Designated Requirement
+"disk31" ejected.
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/cli/iride-cli-0.24.9-macos-aarch64/photocraft-cli: valid on disk
+/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/fork-verify-fp8cdps7/cli/iride-cli-0.24.9-macos-aarch64/photocraft-cli: satisfies its Designated Requirement
+iride-0.24.9-macos-aarch64.dmg 226607950 1df316b12fce5662a984ebb1312e49a984f24d16ff5ab711d1319e0a1a49d88f
+iride-cli-0.24.9-macos-aarch64.zip 72306827 fe449f34e719b0ac79345edfd64023ddd453410d801a9d8bc6961f83b673e4b4
+Verified thin ARM executables, strict ad-hoc signatures, installed copy, version, icons, licences and hashes
+
+fork-public-release.log
+https://github.com/frangled123/photocraft/releases/tag/v0.24.9
+
+fork-public-translations.log
+---- i18n::live_tests::scoped_preview_restores_language_even_after_a_panic stdout ----
+
+thread 'i18n::live_tests::scoped_preview_restores_language_even_after_a_panic' (261095) panicked at crates/ui-egui/src/i18n/live_tests.rs:141:79:
+test unwind
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- macos_ui_fonts::macos_interface_fonts stdout ----
+zh-hans Regular ["SFNS-Regular", "Heiti SC 400", "Inter"]
+zh-hans Semibold ["SFNS-Semibold", "Heiti SC 400", "Inter-SemiBold"]
+zh-hant Regular ["SFNS-Regular", "Heiti TC 400", "Inter"]
+zh-hant Semibold ["SFNS-Semibold", "Heiti TC 400", "Inter-SemiBold"]
+en Regular ["SFNS-Regular", "Heiti SC 400", "Inter"]
+en Semibold ["SFNS-Semibold", "Heiti SC 400", "Inter-SemiBold"]
+
+
+successes:
+    branding::fork_catalog_tests::committed_chinese_rows_are_present_in_the_embedded_catalogs
+    branding::fork_release_tests::macos_declares_every_registered_interface_language
+    branding::fork_release_tests::updates_use_the_fork_and_accept_the_packaged_artifact_stem
+    branding::tests::chinese_native_menu_templates_are_translated
+    branding::tests::fork_labels_localize_without_renaming_upstream_or_user_content
+    branding::tests::product_names_change_after_translation_but_normal_text_stays_borrowed
+    i18n::live_tests::a_control_request_changes_the_drawing_language_in_the_same_frame
+    i18n::live_tests::an_explicit_language_survives_restart_on_a_different_system_language
+    i18n::live_tests::azerbaijani_draw_after_switching_and_restore_after_restart
+    i18n::live_tests::cjk_font_order_follows_the_selected_language
+    i18n::live_tests::drawing_languages_are_isolated_between_threads
+    i18n::live_tests::first_launch_renders_the_system_language_without_overwriting_auto
+    i18n::live_tests::korean_glyphs_remain_available_after_repeated_language_switches
+    i18n::live_tests::preferences_preview_does_not_commit_until_applied_and_survives_reload
+    i18n::live_tests::requested_languages_resolve_regional_preferences
+    i18n::live_tests::scoped_preview_restores_language_even_after_a_panic
+    i18n::live_tests::tool_rail_tooltip_and_flyout_follow_the_selected_language
+    i18n::tests::a_build_without_catalogs_is_english_only
+    i18n::tests::azerbaijani_resolves_locales_and_preferences
+    i18n::tests::bosnian_resolves_locales_and_preferences
+    i18n::tests::bundled_catalogs_are_consistent
+    i18n::tests::candidates_walk_from_specific_to_general
+    i18n::tests::chinese_tags_resolve_by_region_and_script
+    i18n::tests::counts_pick_the_same_plural_form_as_before
+    i18n::tests::french_resolves
+    i18n::tests::georgian_tags_resolve
+    i18n::tests::hebrew_counts_read_one_or_other
+    i18n::tests::hindi_tags_resolve
+    i18n::tests::hungarian_and_portuguese_resolve
+    i18n::tests::id_and_context_rows_win_over_the_plain_label
+    i18n::tests::id_rows_keep_the_shape_of_their_label
+    i18n::tests::indonesian_vietnamese_and_thai_tags_resolve
+    i18n::tests::language_cache_separates_catalogs_and_keys
+    i18n::tests::lookups_fall_back_to_english
+    i18n::tests::picker_lists_english_first_then_names_alphabetically
+    i18n::tests::plurals_and_placeholders
+    i18n::tests::preferences_resolve_with_fallback
+    i18n::tests::serbian_resolves_locales_and_preferences
+    i18n::tests::serbian_tags_reach_the_latin_catalog
+    i18n::tests::spanish_swedish_finnish_danish_and_norwegian_resolve
+    i18n::tests::tamil_tags_and_placeholders
+    i18n::tests::ukrainian_and_arabic_resolve
+    i18n::tests::western_and_legacy_tags_resolve
+    macos_ui_fonts::macos_interface_fonts
+    menus::native_menu::tests::an_open_dialog_blocks_menu_clicks_except_view_navigation
+    menus::native_menu::tests::copy_and_paste_type_from_native_menu
+    menus::native_menu::tests::cut_selected_type_from_native_menu_matches_keyboard_cut
+    menus::native_menu::tests::help_search_lists_each_open_document_once
+    menus::native_menu::tests::native_cut_without_type_edit_keeps_pixel_clipboard_behavior
+    menus::native_menu::tests::opening_or_closing_a_workspace_without_input_rebuilds_the_menus
+    menus::native_menu::tests::the_app_menu_switches_the_ui_language
+    menus::native_menu::tests::the_mac_model_lists_each_standard_item_once
+    menus::native_menu::tests::the_menu_state_follows_the_preferences_the_rows_show
+    menus::native_menu::tests::the_task_bar_tick_follows_the_bar_hidden_without_a_menu_click
+    menus::native_menu::tests::themes_move_to_the_app_menus_appearance
+    panels::brand::tests::the_icon_decodes_to_a_rounded_128_px_tile
+
+test result: ok. 56 passed; 0 failed; 0 ignored; 0 measured; 8522 filtered out; finished in 8.07s
+

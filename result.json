@@ -3,11 +3,52 @@
   "source_sha": "65b53fe4b2a4f59799e5c348847e97b5e607537c",
   "version": "0.24.9",
   "trigger": "refs/tags/fork-release/v0.24.9-attempt.1",
-  "status": "running",
+  "status": "success",
   "run_id": "48980303746",
   "run_attempt": "1",
   "run_url": "https://github.com/frangled123/photocraft/actions/runs/48980303746",
-  "updated_utc": "2026-12-12T13:33:38.802128+00:00",
-  "steps": {},
-  "assets": []
+  "updated_utc": "2026-12-12T15:17:02.000889+00:00",
+  "steps": {
+    "source": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "inputs": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "translations": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "build": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "packages": {
+      "outcome": "success",
+      "conclusion": "success"
+    },
+    "release": {
+      "outcome": "success",
+      "conclusion": "success"
+    }
+  },
+  "assets": [
+    {
+      "name": "SHA256SUMS.txt",
+      "size": 198,
+      "sha256": "0e4272abd9e99c8119e9cd941629110d7ef99c22a1c70049141b1dae02e14ca9"
+    },
+    {
+      "name": "iride-0.24.9-macos-aarch64.dmg",
+      "size": 226607950,
+      "sha256": "1df316b12fce5662a984ebb1312e49a984f24d16ff5ab711d1319e0a1a49d88f"
+    },
+    {
+      "name": "iride-cli-0.24.9-macos-aarch64.zip",
+      "size": 72306827,
+      "sha256": "fe449f34e719b0ac79345edfd64023ddd453410d801a9d8bc6961f83b673e4b4"
+    }
+  ]
 }
