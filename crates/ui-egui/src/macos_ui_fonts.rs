@@ -24,14 +24,6 @@ fn pingfang() -> Option<Vec<u8>> {
             }
         }
     }
-    // Ask Core Text via the same font index as the framework if Apple relocates the asset.
-    #[cfg(target_os = "macos")]
-    {
-        let family = fontique::Collection::default().family_by_name("PingFang SC")?;
-        let blob = family.fonts().iter().find_map(|face| face.load(None))?;
-        return Some(blob.as_ref().to_vec());
-    }
-    #[cfg(not(target_os = "macos"))]
     None
 }
 
@@ -54,13 +46,74 @@ fn face_index(bytes: &[u8], name: &str) -> Option<u32> {
 
 static HAN: OnceLock<Option<Vec<u8>>> = OnceLock::new();
 
+fn draws_chinese(bytes: &[u8], index: u32) -> bool {
+    let Ok(face) = skrifa::FontRef::from_index(bytes, index) else { return false };
+    let map = face.charmap();
+    let outlines = face.outline_glyphs();
+    "中文".chars().all(|c| map.map(c).and_then(|glyph| outlines.get(glyph)).is_some())
+}
+
+#[cfg(target_os = "macos")]
+fn system_sans(region: &str, weight: f32) -> Option<(String, FontData)> {
+    // Some macOS images expose only private PingFangUI outlines that egui cannot draw.
+    // Ask Core Text for the public regional faces, keeping their actual TTC indices.
+    type Faces = Vec<(String, f32, FontData)>;
+    static SC: OnceLock<Faces> = OnceLock::new();
+    static TC: OnceLock<Faces> = OnceLock::new();
+    let cache = if region == "TC" { &TC } else { &SC };
+    let faces = cache.get_or_init(|| {
+        let mut collection = fontique::Collection::default();
+        for family in [format!("PingFang {region}"), format!("Heiti {region}")] {
+            let Some(info) = collection.family_by_name(&family) else { continue };
+            let mut faces = Vec::new();
+            for face in info.fonts() {
+                let Some(blob) = face.load(None) else { continue };
+                if draws_chinese(blob.as_ref(), face.index()) {
+                    let data = FontData::from_blob(std::sync::Arc::new(blob), face.index());
+                    faces.push((family.clone(), face.weight().value(), data));
+                }
+            }
+            if !faces.is_empty() {
+                return faces;
+            }
+        }
+        Vec::new()
+    });
+    let (family, actual, data) = faces.iter().min_by(|a, b| (a.1 - weight).abs().total_cmp(&(b.1 - weight).abs()))?;
+    Some((format!("{family} {actual}"), data.clone()))
+}
+
+fn chinese(region: &str, style: &str, weight: f32) -> Option<(String, FontData)> {
+    let name = format!("PingFang{region}-{style}");
+    if let Some(bytes) = HAN.get_or_init(pingfang).as_deref()
+        && let Some(index) = face_index(bytes, &name)
+        && draws_chinese(bytes, index)
+    {
+        let mut data = FontData::from_static(bytes);
+        data.index = index;
+        return Some((name, data));
+    }
+    #[cfg(target_os = "macos")]
+    if let Some(face) = system_sans(region, weight) {
+        return Some(face);
+    }
+    let _ = weight;
+    #[cfg(fork_ui_sans)]
+    {
+        let bytes = include_bytes!(env!("FORK_UI_SANS"));
+        return Some(("UI Noto Sans CJK SC".into(), FontData::from_static(bytes)));
+    }
+    #[cfg(not(fork_ui_sans))]
+    None
+}
+
 pub(crate) fn prefer(mut fonts: UiFonts<'static>, language: &str) -> UiFonts<'static> {
     let Some(region) = region(language) else { return fonts };
     static SF: OnceLock<Option<Vec<u8>>> = OnceLock::new();
 
     let sf = SF.get_or_init(|| fs::read("/System/Library/Fonts/SFNS.ttf").ok()).as_deref();
     let Some(sf) = sf.filter(|b| skrifa::FontRef::new(b).is_ok_and(|f| f.charmap().map('A').is_some())) else { return fonts };
-    let han = HAN.get_or_init(pingfang).as_deref();
+
     for (family, style, weight) in
         [(FontRef::proportional(), "Regular", 400.0), (FontRef::named("medium"), "Medium", 500.0), (FontRef::named(SEMIBOLD), "Semibold", 600.0)]
     {
@@ -68,13 +121,8 @@ pub(crate) fn prefer(mut fonts: UiFonts<'static>, language: &str) -> UiFonts<'st
         latin.tweak.coords.push(*b"wght", weight);
         latin.tweak.coords.push(*b"opsz", 13.0);
         fonts = fonts.app_face(&format!("SFNS-{style}"), latin, std::slice::from_ref(&family));
-        if let Some(bytes) = han {
-            let name = format!("PingFang{region}-{style}");
-            if let Some(index) = face_index(bytes, &name) {
-                let mut data = FontData::from_static(bytes);
-                data.index = index;
-                fonts = fonts.app_face(&name, data, &[family]);
-            }
+        if let Some((name, data)) = chinese(region, style, weight) {
+            fonts = fonts.app_face(&name, data, &[family]);
         }
     }
     fonts
@@ -96,8 +144,15 @@ fn macos_interface_fonts() {
             eprintln!("{language} {style} {:?}", chain.iter().take(3).collect::<Vec<_>>());
             if cfg!(target_os = "macos") {
                 assert!(chain[0].starts_with(&format!("SFNS-{style}")));
-                assert!(HAN.get_or_init(pingfang).is_some(), "macOS PingFang collection unavailable");
-                assert!(chain[1].starts_with(&format!("PingFang{expected}-{style}")));
+                let (name, data) = chinese(expected, style, if style == "Regular" { 400.0 } else { 600.0 }).expect("Chinese sans face");
+                assert!(chain[1].starts_with(&name));
+                assert!(draws_chinese(data.font.as_ref().as_ref(), data.index));
+                if let Some(bytes) = HAN.get_or_init(pingfang).as_deref()
+                    && let Some(index) = face_index(bytes, &format!("PingFang{expected}-{style}"))
+                    && draws_chinese(bytes, index)
+                {
+                    assert_eq!(name, format!("PingFang{expected}-{style}"));
+                }
             } else {
                 assert!(!chain.iter().any(|s| s.starts_with("SFNS-")));
             }
