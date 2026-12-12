@@ -40,7 +40,11 @@ def binaries(directory):
 def licences(directory):
     for name in ('LICENSE-MIT', 'LICENSE-APACHE', 'NOTICE'):
         assert (directory/name).is_file(), name
-    assert list(directory.rglob('OFL-*.txt')), 'missing embedded font licences'
+    originals = list((Path(os.environ['CRAFT_FONTS_DIR'])/'fonts').glob('*/OFL.txt'))
+    assert originals, 'missing original font licences'
+    for original in originals:
+        name = 'OFL-'+original.parent.name+'.txt'
+        assert any(copy.read_bytes() == original.read_bytes() for copy in directory.rglob(name)), name
 
 assert dmg.is_file() and archive.is_file()
 signature(dmg)

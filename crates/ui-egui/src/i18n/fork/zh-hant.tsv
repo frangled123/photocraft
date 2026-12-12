@@ -266,3 +266,919 @@
 	the display profile reader stopped without an answer	顯示器色彩描述檔讀取程式已停止，未傳回結果
 	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	畫布以 sRGB 顯示。請在「編輯 › 色彩設定」中選擇顯示器色彩描述檔。
 	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	{display} 上的畫布以 sRGB 顯示。請在「編輯 › 色彩設定」中選擇顯示器色彩描述檔。
+	% of height	高度百分比
+	% of width	寬度百分比
+	(none)	（無）
+	16 Bit	16 位
+	16 Bits	16 位
+	16bit	16 位
+	24bit	24 位
+	32 Bit	32 位
+	32 Bits	32 位
+	32bit	32 位
+	3DLUT File	3D LUT 檔案
+	50% gray	50% 灰色
+	8 Bit	8 位
+	8 Bits	8 位
+	A Save Images is still running	仍在儲存影象
+	A connected scanner or camera is not found either; importing through WIA is not available in this version.	也未找到已連線的掃描器或相機。此版本不支援透過 WIA 匯入。
+	A custom shape is placed from its preset	從預設放置自定義形狀
+	Abstract	抽象
+	Abstract Profile	抽象配置檔案
+	Active Layers	活動圖層
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	無法獲取顯示器物理尺寸，實際大小將使用螢幕解析度
+	Actual Size uses the display's physical resolution	實際大小使用顯示器的物理解析度
+	Add Frame to Layer	為圖層新增框架
+	Add Pin	新增控制點
+	Add Transparency Mask	新增透明度蒙版
+	Add Variable	新增變數
+	Add artboard	新增畫板
+	Add from device	從裝置新增
+	Add image	新增影象
+	Add or generate images	新增或生成影象
+	Add the files to load	新增要載入的檔案
+	Add to brushed area	新增到塗刷區域
+	Add to mask areas to apply adjustment to more of the image	擴大蒙版區域，將調整應用到影象的更多部分
+	Adjust spacing to fit	調整間距以適應
+	Adjust the degree of diffusion	調整擴散程度
+	Adjustment	調整
+	Adjustment Composite	調整合成
+	Adjustment:	調整：
+	Align Edges	對齊邊緣
+	Align Layers to Selection	將圖層與選區對齊
+	All Paths	所有路徑
+	All Visible Layers	所有可見圖層
+	Alternate patterns	交替圖案
+	Always use sidecar XMP files	始終使用附屬 XMP 檔案
+	Angle and roundness	角度和圓度
+	Angle from path	沿路徑的角度
+	Answer the layer warning to continue	請先響應圖層警告以繼續
+	Answer the open question first, then delete the group again.	請先回答當前問題，再重新刪除組。
+	Answer the open question first, then delete the tool preset again.	請先回答當前問題，再重新刪除工具預設。
+	Answer the open question first.	請先回答當前問題。
+	Apply the removal	應用移除操作
+	Apply to object	應用於物件
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	暫不支援應用抽象配置檔案。未應用 {name}，圖層保留原 LUT。
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	暫不支援應用裝置連結配置檔案。未應用 {name}，圖層保留原 LUT。
+	Arabic	阿拉伯語
+	Artboard Content Only	僅畫板內容
+	Artboard from Group	從組建立畫板
+	As Typed	按輸入內容
+	As:	存為：
+	Assign Profile	指定配置檔案
+	Audio Track	音軌
+	Author	作者
+	Author Title	作者職務
+	Auto Refresh	自動重新整理
+	Auto Scale Image	自動縮放影象
+	Auto-Blend Layers	自動混合圖層
+	Batch completed with errors. See the error log for details.	批處理已完成，但出現錯誤。詳情請檢視錯誤日誌。
+	Batch finished, but the error log could not be saved.	批處理已完成，但無法儲存錯誤日誌。
+	Bengali	孟加拉語
+	Bit Depth	位深度
+	Blend Images Together	混合影象
+	Blend Method	混合方法
+	Blend Text Colors Using Gamma	使用伽馬值混合文字顏色
+	Blue Filter	藍色濾鏡
+	Blur Pins	模糊控制點
+	Bold Italic	粗斜體
+	Brick Fill	磚形填充
+	Bright Highlights	明亮高光
+	Brightness randomness	亮度隨機性
+	Brush Leash	畫筆牽引線
+	Brush Leash Color	畫筆牽引線顏色
+	Brush Leash Color:	畫筆牽引線顏色：
+	Brush Preset	畫筆預設
+	Brush Preview Color	畫筆預覽顏色
+	Brush Tip Outline	筆尖輪廓
+	Brush tips	筆尖
+	Brushed area	塗刷區域
+	Bulgarian	保加利亞語
+	Byte Order	位元組順序
+	Cancel any current edits	取消當前編輯
+	Cancel could not take back the replacements: other changes came after them.	替換後發生了其他更改，取消操作無法撤銷替換。
+	Cancel current crop operation	取消當前裁剪
+	Cancel transform	取消變換
+	Cannot erase to history because the source history state has no matching layer.	源歷史狀態中沒有匹配圖層，無法抹回曆史狀態。
+	Canvas Extension	畫布擴充套件
+	Canvas Extension Color	畫布擴充套件顏色
+	Canvas Size	畫布大小
+	Canvas menu	畫布選單
+	Case Sensitive	區分大小寫
+	Catalan	加泰羅尼亞語
+	Center Content in Frame	框架內內容居中
+	Change/Find	替換並查詢
+	Changes all layers below. Click to change only the layer below.	影響下方所有圖層。單擊可改為僅影響下一圖層。
+	Changes only the layer below. Click to change all layers below.	僅影響下一圖層。單擊可改為影響下方所有圖層。
+	Changing modes will discard an adjustment layer; change mode anyway?	切換模式將丟棄一個調整圖層，仍要切換嗎？
+	Channel Options	通道選項
+	Check that the device is connected to the computer and switched on.	請檢查裝置是否連線到電腦並已開機。
+	Chinese (Simplified)	中文（簡體）
+	Chinese (Traditional)	中文（繁體）
+	Choose a Workspace	選擇工作區
+	Choose a displacement map	選擇置換圖
+	Choose a file type that supports this document's colour mode and bit depth.	請選擇支援此文件顏色模式和位深度的檔案型別。
+	Choose an object and have the adjustment applied to it	選擇物件並對其應用調整
+	Choose an object rectangle	選擇物件矩形區域
+	Choose how the Patch tool fills a selection	選擇修補工具填充選區的方式
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	從一組曝光照片中選擇至少兩個檔案，合併為高動態範圍影象。
+	Choose two or more files to merge	選擇至少兩個檔案進行合併
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	選擇是否允許移除工具使用生成式 AI。“自動”將根據場景決定
+	Choose which layers to sample	選擇要取樣的圖層
+	Chromatic Aberration	色差
+	Classic gradient	經典漸變
+	Clear Formats	清除格式
+	Clear Tools	清除工具
+	Click a note to view or edit	單擊註釋以檢視或編輯
+	Click and drag to adjust the satin effect.	單擊並拖動以調整光澤效果。
+	Click image to choose new color	單擊影象選擇新顏色
+	Click or drag over the image to enlarge it. The options bar sets the zoom direction.	單擊或在影象上拖動以放大。可在選項欄設定縮放方向。
+	Click outside the text to accept it; Escape, or Command and period, discard the edit.	單擊文字外部確認編輯，按 Escape 或 Command+句點放棄編輯。
+	Click outside the text to accept it; Escape, or Ctrl and period, discard the edit.	單擊文字外部確認編輯，按 Escape 或 Ctrl+句點放棄編輯。
+	Click outside the text, or press Escape, to accept it; Command and period discard the edit.	單擊文字外部或按 Escape 確認編輯，按 Command+句點放棄編輯。
+	Click outside the text, or press Escape, to accept it; Ctrl and period discard the edit.	單擊文字外部或按 Escape 確認編輯，按 Ctrl+句點放棄編輯。
+	Click to choose a new background color.	單擊選擇新背景色。
+	Click to choose a new foreground color	單擊選擇新前景色
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	單擊選擇新前景色，按 Shift、Alt 或 Ctrl 獲取更多選項。
+	Click to choose a new foreground color; Shift, Option and Command add options.	單擊選擇新前景色，按 Shift、Option 或 Command 獲取更多選項。
+	Click to delete the color sampler.	單擊刪除顏色取樣器。
+	Click to place a new color sampler.	單擊放置新顏色取樣器。
+	Click to place the selection's points; Shift, Alt and Ctrl add options.	單擊放置選區控制點，按 Shift、Alt 或 Ctrl 獲取更多選項。
+	Click to place the selection's points; Shift, Option and Command add options.	單擊放置選區控制點，按 Shift、Option 或 Command 獲取更多選項。
+	Click to refresh object finder.	單擊重新整理物件查詢器。
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	單擊設定首個固定點，按 Shift、Alt 或 Ctrl 獲取更多選項。
+	Click to set the first fastening point; Shift, Option and Command add options.	單擊設定首個固定點，按 Shift、Option 或 Command 獲取更多選項。
+	Click to zoom in, or drag a marquee to zoom to that area.  Alt and Ctrl give more options.	單擊放大，或拖出選框放大該區域。按 Alt 或 Ctrl 獲取更多選項。
+	Click to zoom in, or drag a marquee to zoom to that area.  Option and Command give more options.	單擊放大，或拖出選框放大該區域。按 Option 或 Command 獲取更多選項。
+	Click to zoom out. Alt and Ctrl give more options.	單擊縮小。按 Alt 或 Ctrl 獲取更多選項。
+	Click to zoom out. Option and Command give more options.	單擊縮小。按 Option 或 Command 獲取更多選項。
+	Clockwise	順時針
+	Clone source	仿製源
+	Clone source overlay	仿製源疊加
+	Close All Other Groups	關閉所有其他組
+	Close This Group	關閉此組
+	Close the Color Picker first.	請先關閉拾色器。
+	Close the current confirmation before changing modes.	切換模式前請關閉當前確認框。
+	Close the end-of-search message to continue	關閉搜尋結束提示以繼續
+	Cloud	雲端
+	Collage	拼貼
+	Color Handling	顏色處理
+	Color Picker (Satin Color)	拾色器（光澤顏色）
+	Color Replacement tool	顏色替換工具
+	Color Swatch Name	色板名稱
+	Color marks masked areas	顏色表示蒙版區域
+	Color marks selected areas	顏色表示選中區域
+	Color randomness	顏色隨機性
+	Color samplers	顏色取樣器
+	Command Palette	命令面板
+	Commit	確認
+	Commit any current edits	確認當前編輯
+	Commit current crop operation	確認當前裁剪
+	Commit or cancel the transform first	請先確認或取消變換
+	Commit transform	確認變換
+	Common	通用
+	Content-Aware Fill Transparent Areas	內容識別填充透明區域
+	Content-Aware Move	內容識別移動
+	Content-Aware Move Selection	內容識別移動選區
+	Contextual	上下文相關
+	Control	控制
+	Control how closely the patch preserves edges and texture	控制修補時保留邊緣和紋理的程度
+	Control how much the patch color adapts to its surroundings	控制修補顏色適應周圍環境的程度
+	Convert Profile to sRGB	將配置檔案轉換為 sRGB
+	Converted to a linked Smart Object	已轉換為連結的智慧物件
+	Converted to layers. Smart filters that could not be kept were discarded: {count}	已轉換為圖層。已丟棄無法保留的智慧濾鏡，數量為 {count}
+	Copy Shape Attributes	複製形狀屬性
+	Copyright Status	版權狀態
+	Copyrighted	受版權保護
+	Correction Options	校正選項
+	Could not complete your request because its group is locked	所在組已鎖定，無法完成請求
+	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	此工具不支援索引顏色影象，無法完成請求。請先將影象轉換為 RGB 或其他支援的模式。
+	Could not create a new sampler because the maximum number of samplers is {max}.	取樣器數量上限為 {max}，無法新建。
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	Iride 無法識別此檔案型別，無法開啟“{name}”。
+	Could not open the Image Processor settings file.	無法開啟影象處理器設定檔案。
+	Could not read Image Processor settings: {error}	無法讀取影象處理器設定：{error}
+	Could not use the brush tool because the target channel is hidden.	目標通道已隱藏，無法使用畫筆工具。
+	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	透視裁剪工具不支援點陣圖影象，請先轉換為灰度模式。
+	Could not use the perspective crop tool because the image contains unsupported layers types.	影象含有不支援的圖層型別，無法使用透視裁剪工具。
+	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	未找到可選物件。可能是邊緣對比度不足，或物件過小。
+	Count Group Name	計陣列名稱
+	Count Group Name:	計陣列名稱：
+	Count markers	計數標記
+	Counter clockwise	逆時針
+	Create new layer	新建圖層
+	Create new layer with results	用結果新建圖層
+	Croatian	克羅埃西亞語
+	Crop Preview	裁剪預覽
+	Crop presets	裁剪預設
+	Crop the image before closing?	關閉前裁剪影象嗎？
+	Cross Weave	交叉編織
+	Customize Save Dialog File Formats	自定義儲存對話方塊檔案格式
+	Customize Toolbar	自定義工具欄
+	Cylindrical	圓柱形
+	Czech	捷克語
+	Danish	丹麥語
+	Darker	較暗
+	Dashed Lines	虛線
+	Data Order	資料順序
+	Data Points	資料點
+	Data Points:	資料點：
+	Data Set:	資料組：
+	Data Sets as Files	將資料組匯出為檔案
+	Data Sets as Files stopped at “{name}”	匯出資料組檔案時在“{name}”處停止
+	Data Sets as Files stopped at “{name}”. Data sets not exported (replacement file not found): {names}	匯出資料組檔案時在“{name}”處停止。未匯出的資料組（未找到替換檔案）：{names}
+	Data Sets as Files stopped: another question is open	已停止匯出資料組檔案，尚有其他問題待回答
+	Data Sets as Files stopped: the document changed while the question was open	已停止匯出資料組檔案，詢問期間文件發生了變化
+	Data points must be set before measurements can be recorded.	記錄測量值前必須設定資料點。
+	Data sets not exported (replacement file not found): {names}	未匯出的資料組（未找到替換檔案）：{names}
+	Decide how the frame and its content fit in relation to each other	設定框架與其內容相互適應的方式
+	Deep Shadows	深陰影
+	Delete Crop Preset	刪除裁剪預設
+	Delete Pin	刪除控制點
+	Delete the group “{group}” and its contents or delete only the group?	刪除組“{group}”及其內容，還是僅刪除組？
+	Delete the tool preset "{name}"?	刪除工具預設“{name}”嗎？
+	Delete this adjustment layer.	刪除此調整圖層。
+	Describe "{name}": ({bytes} bytes)	描述“{name}”：（{bytes} 位元組）
+	Destination Folder	目標資料夾
+	Destination does not exist.	目標不存在。
+	Devanagari	天城文
+	Device	裝置
+	Device Link	裝置連結
+	Device Link Profile	裝置連結配置檔案
+	Digits:	位數：
+	Dir	目錄
+	Disable Format	禁用格式
+	Disable Layer Effects	禁用圖層效果
+	Disable Symmetry Path	禁用對稱路徑
+	Disable Vector Mask	禁用向量蒙版
+	Disabled File Formats	已禁用的檔案格式
+	Distance from path	距路徑的距離
+	Document Per Artboard	每個畫板一個文件
+	Document Tab	文件標籤頁
+	Documents must be saved before they can be merged.	合併前必須儲存文件。
+	Don't Crop	不裁剪
+	Don't Enlarge	不放大
+	Don't Flatten	不拼合
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	拖放檔案格式以自定義已儲存的列表。“另存為”和“儲存副本”仍使用標準列表。
+	Drag to fill with a gradient.	拖動以填充漸變。
+	Drag to move the color sampler.	拖動以移動顏色取樣器。
+	Drag to move the color sampler; Alt deletes it.	拖動以移動顏色取樣器，按 Alt 刪除。
+	Drag to move the color sampler; Option deletes it.	拖動以移動顏色取樣器，按 Option 刪除。
+	Drag to move the layer or a copy of the selection.	拖動以移動圖層或選區副本。
+	Drag to move the layer or selection in 45 degree steps.	拖動以 45 度為增量移動圖層或選區。
+	Drag to move the layer or selection.	拖動以移動圖層或選區。
+	Drag to paint with the foreground color. Shift, Alt and Ctrl change the brush options.	拖動以前景色繪製。按 Shift、Alt 或 Ctrl 更改畫筆選項。
+	Drag to paint with the foreground color. Shift, Option and Command change the brush options.	拖動以前景色繪製。按 Shift、Option 或 Command 更改畫筆選項。
+	Drag to scroll the image in any direction.  Alt and Ctrl give more options	拖動可向任意方向滾動影象。按 Alt 或 Ctrl 獲取更多選項
+	Drag to scroll the image in any direction.  Option and Command give more options	拖動可向任意方向滾動影象。按 Option 或 Command 獲取更多選項
+	Dragged tools	已拖動的工具
+	Draws a crosshair at the center of the brush outline.	在畫筆輪廓中心繪製十字線。
+	Drop files to open them	放下檔案以開啟
+	Droplet	快捷批處理
+	Duplicate Group	複製組
+	Duplicate Group…	複製組…
+	Duplicate Layers	複製多個圖層
+	Duplicate layer	複製圖層
+	Duplicate:	複製：
+	EV:	曝光值（EV）：
+	Edit Adjustment…	編輯調整…
+	Embedded the linked Smart Object	已嵌入連結的智慧物件
+	Enable Format	啟用格式
+	Enable Layer Effects	啟用圖層效果
+	Encoding	編碼
+	Encoding:	編碼：
+	English (UK)	英語（英國）
+	English (US)	英語（美國）
+	Enhance edge	增強邊緣
+	Enter a name for the swatch.	請輸入色板名稱。
+	Enter a pixel value between {low} and {high}. The previous value was kept.	請輸入介於 {low} 和 {high} 之間的畫素值。已保留原值。
+	Enter text to find	輸入要查詢的文字
+	Entire Image	整個影象
+	Equalize Histogram	直方圖均衡化
+	Erase only contiguous pixels	僅擦除連續畫素
+	Errors	錯誤
+	Estonian	愛沙尼亞語
+	Europe General Purpose 3	歐洲通用 3
+	Europe Prepress 3	歐洲印前 3
+	Europe Web/Internet 2	歐洲網頁/網際網路 2
+	Even Color Weights	均等顏色權重
+	Event	事件
+	Export Data Sets as Files	將資料組匯出為檔案
+	Export Options	匯出選項
+	Export Paths to File	將路徑匯出到檔案
+	Export Selected Artboards	匯出所選畫板
+	Export/Import Presets	匯出/匯入預設
+	Exported to {file}	已匯出到 {file}
+	Exposure Time, f-Stop and ISO	曝光時間、光圈和 ISO
+	Exposure Time:	曝光時間：
+	Extra Bold	特粗體
+	Eyedroppers	吸管
+	File Extension	副檔名
+	File Info	檔案資訊
+	File Info Categories	檔案資訊類別
+	File Info Page	檔案資訊頁
+	File Name Prefix	檔名字首
+	File Name Prefix:	檔名字首：
+	File Type	檔案型別
+	File Type:	檔案型別：
+	Fill Color	填充顏色
+	Fill Frame Proportionally	按比例填充框架
+	Fill Mode	填充模式
+	Fill Subpaths…	填充多個子路徑…
+	Fill Subpath…	填充子路徑…
+	Fill composite image	填充複合影象
+	Fill only contiguous pixels	僅填充連續畫素
+	Fill with neutral color	用中性色填充
+	Find What:	查詢內容：
+	Find a match before changing it	請先找到匹配項再替換
+	Find and Replace Text is not available right now	當前無法查詢和替換文字
+	Finnish	芬蘭語
+	Flame can't draw on this layer because the layer is locked.	圖層已鎖定，無法在此圖層繪製火焰。
+	Flatten All Layers	拼合所有圖層
+	Forward	前進
+	Frame Rate	幀速率
+	Free Transform Path	自由變換路徑
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	畫板不支援自由變換。請選擇其中的圖層來變換內容。
+	French (Canada)	法語（加拿大）
+	Full Size Brush Tip	全尺寸筆尖
+	Generative AI mode	生成式 AI 模式
+	Generative AI off	關閉生成式 AI
+	Generative AI on	開啟生成式 AI
+	Generative AI processing	生成式 AI 處理中
+	Geometric Distortion	幾何畸變
+	Geometric Distortion Correction	幾何畸變校正
+	Georgian	喬治亞語
+	German (Switzerland)	德語（瑞士）
+	Glossy Paper	光面紙
+	Gradient mode	漸變模式
+	Gradient presets	漸變預設
+	Gradient style	漸變樣式
+	Greek	希臘語
+	Green Filter	綠色濾鏡
+	Grid Size	網格大小
+	Grid View	網格檢視
+	Group Images by Folder	按資料夾對影象分組
+	Group Only	僅組
+	Group and Contents	組及內容
+	Gujarati	古吉拉特語
+	Gurmukhi	古木基文
+	H:	高：
+	Hard Edge	硬邊
+	Header	頁首
+	Hebrew	希伯來語
+	Height (pixels)	高度（畫素）
+	Hide Contextual Task Bar	隱藏上下文工作列
+	Hide Group	隱藏組
+	Hide Mesh	隱藏網格
+	Hide count group	隱藏計陣列
+	Hides the cursor during a stroke, which keeps large brushes responsive.	繪製時隱藏游標，以保持大畫筆響應流暢。
+	History Options	歷史記錄選項
+	Hold to see the image without this layer's latest changes.	按住可檢視應用此圖層最新更改前的影象。
+	How thick the brush outline is drawn on the canvas.	畫布上畫筆輪廓的粗細。
+	Hungarian	匈牙利語
+	ICC Profile	ICC 配置檔案
+	ISO:	感光度（ISO）：
+	Ignore Accents	忽略重音符號
+	Ignore sidecar XMP files	忽略附屬 XMP 檔案
+	Image Processor settings contain an unescaped ampersand.	影象處理器設定含有未轉義的 & 符號。
+	Image Processor settings must be UTF-8.	影象處理器設定必須採用 UTF-8 編碼。
+	Image Statistics	影象統計
+	Image {n} of {m}	第 {n} 張影象，共 {m} 張
+	Images in subfolders will start on a new Contact Sheet	子資料夾中的影象將另起一張聯絡表
+	Images saved: {written}	已儲存影象：{written}
+	Images saved: {written} of {count}. Could not be saved: {failed}	共 {count} 張影象，已儲存 {written} 張。無法儲存：{failed}
+	Import Brushes	匯入畫筆
+	Import Data Set	匯入資料組
+	Import Data Set is not open.	“匯入資料組”未開啟。
+	Import Gradients	匯入漸變
+	Import Options	匯入選項
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	已匯入 {profile}。無法在顏色設定中將其選為工作空間。
+	Include Artboard Name	包含畫板名稱
+	Include Background in Export	匯出時包含背景
+	Include ICC Profile	包含 ICC 配置檔案
+	Include Overlapping Areas	包含重疊區域
+	Include Subfolders	包含子資料夾
+	Indonesian	印度尼西亞語
+	Infrared Foliage	紅外植被
+	Input	輸入
+	Input Folder	輸入資料夾
+	Insert Menu Item	插入選單項
+	Insert Stop	插入停止點
+	Interleaved	交錯
+	Intersect Transparency Mask	與透明度蒙版相交
+	Invalid Image Processor setting: {setting}	無效的影象處理器設定：{setting}
+	Invalid Zoom	縮放比例無效
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	數值無效。請輸入 {low} 至 {high} 之間的整數。已恢復上一個有效值。
+	Invalid panel layout	無效的面板佈局
+	Invert Source 1	反相源 1
+	Invert Source 2	反相源 2
+	Japan Color for Newspaper	日本報紙色彩
+	Japan General Purpose 2	日本通用 2
+	Japan Magazine Advertisement Color	日本雜誌廣告色彩
+	Japan Prepress 2	日本印前 2
+	Japan Web/Internet	日本網頁/網際網路
+	Kannada	卡納達語
+	Keep pattern upright	保持圖案直立
+	Keep the same source offset between strokes	在不同筆畫間保持相同的源偏移量
+	Keep the smart filters? Yes applies them to the pixels of the converted layers; No discards them.	保留智慧濾鏡嗎？選“是”將其應用於轉換後圖層的畫素，選“否”則丟棄。
+	Keeping existing data sets during import is not supported yet.	匯入時暫不支援保留現有資料組。
+	Kept {name}: it could not be moved to the trash ({error})	已保留 {name}，無法移至廢紙簍（{error}）
+	Keyboard Shortcut	鍵盤快捷鍵
+	Keywords	關鍵詞
+	LZW Compression	LZW 壓縮
+	Last Channel is Transparency	最後一個通道表示透明度
+	Latvian	拉脫維亞語
+	Layer Cleanup	清理圖層
+	Layer Comps To Files was successful.	已成功將圖層複合匯出為檔案。
+	Layer Mask Display Options	圖層蒙版顯示選項
+	Layer from Background was cancelled	已取消將背景轉換為圖層
+	Layer marquee	圖層選框
+	Layer rollover	圖層懸停效果
+	Layer visibility	圖層可見性
+	Layers to Files needs a document with multiple layers.	將圖層匯出為檔案需要多圖層文件。
+	Lens Correction	鏡頭校正
+	Lens Correction Profile	鏡頭校正配置檔案
+	Lighter	較亮
+	Limits	限制
+	Line preview	線條預覽
+	Liquify was canceled before it was applied.	液化已在應用前取消。
+	Lithuanian	立陶宛語
+	Load Abstract Profile…	載入抽象配置檔案…
+	Load DeviceLink Profile…	載入裝置連結配置檔案…
+	Load Gradients…	載入漸變…
+	Load a settings file from disk	從磁碟載入設定檔案
+	Local Adaptation	區域性適應
+	Lock Group	鎖定組
+	Log (*.TXT)	日誌 (*.TXT)
+	Log Errors to File	將錯誤記錄到檔案
+	Lookup	查詢
+	Make Symmetry Path	建立對稱路徑
+	Malayalam	馬拉雅拉姆語
+	Mandala Symmetry	曼陀羅對稱
+	Manual Refresh	手動重新整理
+	Manually Set EV	手動設定曝光值
+	Marathi	馬拉地語
+	Mask Color	蒙版顏色
+	Mask mode	蒙版模式
+	Mask…	蒙版…
+	Match Best Profile	匹配最佳配置檔案
+	Matte Color	雜邊顏色
+	Matte Paper	啞光紙
+	Max distance from path	距路徑的最大距離
+	Maximize Compatibility	最大限度相容
+	Maximum scale factor	最大縮放係數
+	May use generative AI	可能使用生成式 AI
+	Memory Usage Percent	記憶體使用百分比
+	Merge Channels	合併通道
+	Merge Clipping Mask	合併剪貼蒙版
+	Merge to HDR Pro	合併到 HDR Pro
+	Merge to HDR Pro is unavailable	無法合併到 HDR Pro
+	Minimum scale factor	最小縮放係數
+	Mixer Brush tool	混合器畫筆工具
+	Monitor Color	顯示器顏色
+	More properties	更多屬性
+	Moved {files} to the trash	已將 {files} 移至廢紙簍
+	Multi-Page Document	多頁文件
+	Name Options	名稱選項
+	Neutral color	中性色
+	Neutral color: {color}	中性色：{color}
+	New Artboard	新建畫板
+	New Artboard from Layers	從圖層新建畫板
+	New Brush	新建畫筆
+	New Channel	新建通道
+	New Crop Preset	新建裁剪預設
+	New Gradient…	新建漸變…
+	New Group from Layers	從圖層新建組
+	New Set	新建集合
+	New Spot Channel	新建專色通道
+	New Tool Preset…	新建工具預設…
+	New Workflow Preset	新建工作流程預設
+	New Workflow Preset…	新建工作流程預設…
+	Next Data Set	下一個資料組
+	No Cursor While Painting	繪製時隱藏游標
+	No Tool Presets Defined for Current Tool.	當前工具未定義工具預設。
+	No WIA-compatible device was found.	未找到相容 WIA 的裝置。
+	No active type edit	當前沒有正在編輯的文字
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.	沒有可減去的塗刷區域。請關閉“每筆後移除”並先塗刷一個區域。
+	No characters are selected	未選擇字元
+	No document is open.	沒有開啟的文件。
+	No file has been selected	未選擇檔案
+	No layer comp is selected or applied, so nothing was exported.	未選擇或應用圖層複合，因此未匯出任何內容。
+	No more found, one replacement made.	未找到更多匹配項，已替換 1 處。
+	No more found, {count} replacements made.	未找到更多匹配項，已替換 {count} 處。
+	No pattern to preview	沒有可預覽的圖案
+	No pixels are more than 50% selected. The selection edges will not be visible.	沒有畫素的選中程度超過 50%，選區邊緣將不可見。
+	No sky was detected	未檢測到天空
+	No text is being edited	沒有正在編輯的文字
+	No tool presets are defined for the current tool.	當前工具未定義工具預設。
+	None found, no replacements made.	未找到匹配項，未進行替換。
+	Normal Brush Tip	標準筆尖
+	North America General Purpose 2	北美通用 2
+	North America Newspaper	北美報紙
+	North America Prepress 2	北美印前 2
+	North America Web/Internet	北美網頁/網際網路
+	Norwegian (Bokmål)	挪威語（書面語）
+	Norwegian (Nynorsk)	挪威語（新挪威語）
+	Not available yet	暫不可用
+	Number Layers	為圖層編號
+	Object Subtract	減去物件
+	Odia	奧里亞語
+	Offset between rows	行間偏移
+	Only 8 bits can be read so far	目前只能讀取 8 位
+	Open Other Groups	開啟其他組
+	Open This Group	開啟此組
+	Open the Brush Preset picker	開啟畫筆預設選擇器
+	Opened Files	已開啟的檔案
+	Other Cursor	其他游標
+	Other Cursors	其他游標
+	Other tools show a crosshair as the pointer.	其他工具使用十字線作為指標。
+	Other tools show their tool icon as the pointer.	其他工具使用各自的圖示作為指標。
+	Other...	其他...
+	Output Folder	輸出資料夾
+	Output Medium	輸出介質
+	Overlay Options	疊加選項
+	Overlay options	疊加選項
+	Override Action "Open" Commands	覆蓋動作中的“開啟”命令
+	Override Action "Save As" Commands	覆蓋動作中的“另存為”命令
+	Package	打包
+	Painting Cursor	繪畫游標
+	Painting Cursors	繪畫游標
+	Painting area diameter	繪畫區域直徑
+	Painting tolerance	繪畫容差
+	Painting tools show a crosshair as the pointer.	繪畫工具使用十字線作為指標。
+	Painting tools show their tool icon as the pointer.	繪畫工具使用各自的圖示作為指標。
+	Palette	調色盤
+	Paragraph Text Size	段落文字大小
+	Paste Shape Attributes	貼上形狀屬性
+	Patch	修補
+	Patch destination from source	用源區域修補目標區域
+	Patch source from destination	用目標區域修補源區域
+	Pattern Angle	圖案角度
+	Pattern Name	圖案名稱
+	Pattern Scale	圖案縮放
+	Pattern preview	圖案預覽
+	Pattern rotate angle	圖案旋轉角度
+	Pattern spacing	圖案間距
+	Pattern translation along height	圖案垂直平移
+	Pattern translation along width	圖案水平平移
+	Pause For takes a whole number of seconds	暫停時間必須為整數秒
+	Persian	波斯語
+	PhotoCraft Nightly	PhotoCraft 每夜版
+	PhotoCraft Nightly could not record session health in its private profile. You can still edit, but abnormal-exit detection is unavailable.	PhotoCraft 每夜版無法在獨立配置中記錄會話狀態。仍可編輯，但無法檢測異常退出。
+	PhotoCraft cannot search for WIA devices yet.	Iride 暫時無法搜尋 WIA 裝置。
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	圖形錯誤後 Iride 無法儲存未儲存的工作以供恢復，請手動儲存。
+	Pick an XML file to load	選擇要載入的 XML 檔案
+	Pick an XML file to save	選擇要儲存的 XML 檔案
+	Picture Frame can't draw on this layer because the layer is locked.	圖層已鎖定，無法在此圖層繪製相框。
+	Pin menu	固定選單
+	Place	置入
+	Place Along Path	沿路徑放置
+	Place Embedded	置入嵌入物件
+	Placing is not available for Indexed Color documents.	索引顏色文件不支援置入。
+	Playhead	播放頭
+	Please select the lens profile (LCP) to apply.	請選擇要應用的鏡頭配置檔案（LCP）。
+	Please specify destination.	請指定目標位置。
+	Polish	波蘭語
+	Portuguese (Brazil)	葡萄牙語（巴西）
+	Portuguese (Portugal)	葡萄牙語（葡萄牙）
+	Preserve Artboard	保留畫板
+	Preset Manager	預設管理器
+	Preset options	預設選項
+	Pressure Curve	壓力曲線
+	Preview (Alt+P)	預覽（Alt+P）
+	Preview off	關閉預覽
+	Preview on	開啟預覽
+	Previous Data Set	上一個資料組
+	Printer Profile	印表機配置檔案
+	Projection	投影
+	Public Domain	公有領域
+	Punjabi	旁遮普語
+	Quick Mask Options	快速蒙版選項
+	RAW Develop is already open	RAW 顯影已開啟
+	RAW color profile unavailable	RAW 顏色配置檔案不可用
+	Radial Symmetry	徑向對稱
+	Random Fill	隨機填充
+	Range of colors to fill	要填充的顏色範圍
+	Rasterize Vector Mask	柵格化向量蒙版
+	Raw Options	原始資料選項
+	Raw Options is already open	原始資料選項已開啟
+	Red Filter	紅色濾鏡
+	Relinked Smart Object	已重新連結智慧物件
+	Remember to disable the printer's color management in the print settings dialog box.	請記得在列印設定對話方塊中禁用印表機的色彩管理。
+	Remember to enable the printer's color management in the print settings dialog box.	請記得在列印設定對話方塊中啟用印表機的色彩管理。
+	Remove Ghosts	移除重影
+	Remove Variable	移除變數
+	Remove area after a single stroke	單筆後移除區域
+	Remove background	移除背景
+	Rename Layers	重新命名圖層
+	Rendering Intent	渲染意圖
+	Replace Adjustment	替換調整
+	Replace Existing Data Sets	替換現有資料組
+	Replace Layer Mask?	替換圖層蒙版？
+	Replace Vector Mask?	替換向量蒙版？
+	Replace the Shape's Path?	替換形狀的路徑？
+	Replaced Smart Object contents	已替換智慧物件內容
+	Report a problem	報告問題
+	Reposition	重新定位
+	Reset All Warning Dialogs	重置所有警告對話方塊
+	Reset Depth	重置深度
+	Reset {}	重置 {}
+	Resize to Fit	調整大小以適應
+	Restore default settings?	恢復預設設定？
+	Restore the defaults for every tool?	恢復所有工具的預設設定？
+	Retain When Saving	儲存時保留
+	Return this adjustment to its default settings.	將此調整恢復為預設設定。
+	Reverse Page Order	反轉頁面順序
+	Ring spacing	圓環間距
+	Romanian	羅馬尼亞語
+	Rotate Canvas	旋轉畫布
+	Rotate For Best Fit	旋轉以最佳適配
+	Rotate pattern	旋轉圖案
+	Run	執行
+	Same as Source	與源相同
+	Sample	取樣
+	Sample all layers	對所有圖層取樣
+	Sample content from all visible layers	從所有可見圖層取樣
+	Sampling	取樣方式
+	Save Dialog File Format Options	儲存對話方塊檔案格式選項
+	Save Images failed: {error}	儲存影象失敗：{error}
+	Save Images stopped. Images saved: {written} of {count}	已停止儲存影象。共 {count} 張，已儲存 {written} 張
+	Save Images stopped; the images saved before are kept	已停止儲存影象，之前儲存的影象已保留
+	Save and Close	儲存並關閉
+	Save as JPEG	存為 JPEG
+	Save as PSD	存為 PSD
+	Save as TIFF	存為 TIFF
+	Save the current dialog settings to disk	將當前對話方塊設定儲存到磁碟
+	Save this document to apply your changes to the smart object in "{name}".	儲存此文件以將更改應用於“{name}”中的智慧物件。
+	Saved RGB profile unavailable	已儲存的 RGB 配置檔案不可用
+	Saved with notes	已連同註釋儲存
+	Saving	正在儲存
+	Saving Image Processor settings is unavailable.	無法儲存影象處理器設定。
+	Saving {count} images	正在儲存 {count} 張影象
+	Scale (%)	縮放（%）
+	Scale Layer Effects	縮放圖層效果
+	Scale progression	縮放遞進
+	Script Alert	指令碼警告
+	Script Events Manager	指令碼事件管理器
+	Script Files	指令碼檔案
+	Seamless Tones and Colors	無縫色調和顏色
+	Search All Layers	搜尋所有圖層
+	Search All Layers is not available while editing type	編輯文字時無法搜尋所有圖層
+	Search for tools, help, and more	搜尋工具、幫助等
+	Segment Count:	分段數：
+	Select All Pins	選擇所有控制點
+	Select File…	選擇檔案…
+	Select Folder…	選擇資料夾…
+	Select a data set to apply.	選擇要應用的資料組。
+	Select a tool preset shown in the list first.	請先選擇列表中的工具預設。
+	Select folder	選擇資料夾
+	Select the font style	選擇字型樣式
+	Selected Adjustments	所選調整
+	Selected Layer	所選圖層
+	Selected Layer Comp Only	僅所選圖層複合
+	Selection mode	選擇模式
+	Separations	分色
+	Serbian	塞爾維亞語
+	Set Auto Rotation	設定自動旋轉
+	Set Data Points…	設定資料點…
+	Set Frame stroke type	設定框架描邊型別
+	Set Frame stroke width	設定框架描邊寬度
+	Set additional options	設定其他選項
+	Set align type for stroke	設定描邊對齊方式
+	Set an exposure for every image	為每張影象設定曝光值
+	Set opacity for fill	設定填充不透明度
+	Set radius of rounded corners	設定圓角半徑
+	Set selection preview overlay opacity.	設定選區預覽疊加的不透明度。
+	Set source for fill area	設定填充區域的來源
+	Shape preview	形狀預覽
+	Shape properties	形狀屬性
+	Sharpen For	銳化目標
+	Shift adds to the selection; with the button up it constrains a straight segment.	按 Shift 新增到選區，鬆開滑鼠按鈕時按 Shift 可約束直線段。
+	Shift and Alt change the move options.	按 Shift 和 Alt 更改移動選項。
+	Shift and Option change the move options.	按 Shift 和 Option 更改移動選項。
+	Shift constrains it to 45 degree steps.	按 Shift 以 45 度為增量進行約束。
+	Show All Tool Presets	顯示所有工具預設
+	Show Brush Leash While Smoothing	平滑時顯示畫筆牽引線
+	Show Contextual Task Bar	顯示上下文工作列
+	Show Crosshair in Brush Tip	筆尖內顯示十字線
+	Show Current Tool Presets	顯示當前工具預設
+	Show Group	顯示組
+	Show Inactive Artboard Guides	顯示非活動畫板參考線
+	Show Only Crosshair While Painting	繪製時僅顯示十字線
+	Show all objects	顯示所有物件
+	Show all objects (hold N to toggle preview mode)	顯示所有物件（按住 N 切換預覽模式）
+	Show count group	顯示計陣列
+	Show or hide the painted mask areas	顯示或隱藏已繪製的蒙版區域
+	Show or hide this adjustment layer.	顯示或隱藏此調整圖層。
+	Show previously dismissed warning dialogs again?	再次顯示之前關閉的警告對話方塊嗎？
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.	繪製時僅顯示十字線，以保持大畫筆響應流暢。
+	Sidecars	附屬檔案
+	Size (bytes)	大小（位元組）
+	Size (pt)	大小（磅）
+	Skip	跳過
+	Skip All	全部跳過
+	Skip symbol rotation	跳過符號旋轉
+	Slovak	斯洛伐克語
+	Slovenian	斯洛維尼亞語
+	Smoothes edge transition	平滑邊緣過渡
+	Snapped to 45°	已吸附到 45°
+	Some file formats cannot be disabled	部分檔案格式無法禁用
+	Some notes are placed outside the canvas.	部分註釋位於畫布外。
+	Source 1 Channel	源 1 通道
+	Source 2 Channel	源 2 通道
+	Source Folder	原始檔夾
+	Source Images	源影象
+	Source Mode	源模式
+	Spherical	球面
+	Spiral	螺旋
+	Star Ratio	星形比例
+	Start At:	起始值：
+	Starting Serial Number	起始序列號
+	Stop for Errors	出錯時停止
+	Stop recording or playback before changing the Actions library.	更改動作庫前請停止錄製或播放。
+	Stroke Color	描邊顏色
+	Stroke Subpaths…	描邊多個子路徑…
+	Stroke Subpath…	描邊子路徑…
+	Stroke footprint	筆畫覆蓋範圍
+	Stroke preview	描邊預覽
+	Strong Blue Filter	強藍色濾鏡
+	Strong Red Filter	強紅色濾鏡
+	Structure	結構
+	Style Library	樣式庫
+	Subtract Transparency Mask	減去透明度蒙版
+	Subtract from brushed area	從塗刷區域減去
+	Subtract from mask areas to remove adjustment from areas of the image	從蒙版區域減去，以移除影象區域性的調整
+	Suppress Color Profile Warnings	不顯示顏色配置檔案警告
+	Suppress File Open Options Dialogs	不顯示檔案開啟選項對話方塊
+	Swatch color	色板顏色
+	Swedish	瑞典語
+	Symmetry Fill	對稱填充
+	Symmetry type	對稱型別
+	System temp folder: {path}	系統臨時資料夾：{path}
+	Tab Group	標籤頁組
+	Table Order	表格順序
+	Tablet Input	數位板輸入
+	Tamil	泰米爾語
+	Target Mode	目標模式
+	Telugu	泰盧固語
+	Template Folder	模板資料夾
+	Text Anti-aliasing	文字抗鋸齒
+	Text File (*.TXT)	文字檔案 (*.TXT)
+	Text Orientation	文字方向
+	Text frame	文字框
+	Text on path	路徑文字
+	Text outline	文字輪廓
+	Thai	泰語
+	The Actions file is too large.	動作檔案過大。
+	The Actions library changed. Choose the command again.	動作庫已更改。請重新選擇命令。
+	The Eraser cannot edit this adjustment layer's content directly.	橡皮擦無法直接編輯此調整圖層的內容。
+	The Image Processor settings file is too large.	影象處理器設定檔案過大。
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	此對話方塊開啟時已啟用標尺工具。可用它測量畫素長度以設定比例。
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	汙點修復畫筆工具自動取樣畫素，一步即可修復汙點。如需手動設定源，請使用修復畫筆工具。
+	The Type editor could not paste	文字編輯器無法貼上
+	The actions changed. Request Replace Actions again.	動作已更改，請重新執行“替換動作”。
+	The active document changed while Check Spelling was open	拼寫檢查期間活動文件已更改
+	The active document changed. Return to the original document or reopen the dialog.	活動文件已更改。請返回原文件或重新開啟對話方塊。
+	The brush outline marks the whole area the brush covers.	畫筆輪廓標示畫筆覆蓋的整個區域。
+	The brush outline marks where the brush paints at half strength.	畫筆輪廓標示繪製強度為一半的位置。
+	The color of the line that joins a smoothed stroke to the pointer.	連線平滑筆畫和指標的線條顏色。
+	The color of the preview shown while you edit a brush.	編輯畫筆時顯示的預覽顏色。
+	The command "Color Balance" is not currently available.	當前無法使用“色彩平衡”命令。
+	The command 'Select' is not currently available	當前無法使用“選擇”命令
+	The command permissions changed. Choose the command again.	命令許可權已更改，請重新選擇命令。
+	The data set file is not valid UTF-8	資料組檔案不是有效的 UTF-8 編碼
+	The destination document is no longer open. Choose another one.	目標文件已關閉，請選擇其他文件。
+	The dialog names no action	對話方塊未指定動作
+	The document changed. Choose the image mode again.	文件已更改，請重新選擇影象模式。
+	The document changed. Drag the mask again to replace it.	文件已更改，請重新拖動蒙版以替換它。
+	The document changed. Open Count Group Name again.	文件已更改，請重新開啟“計陣列名稱”。
+	The document changed. Open Rename Layers again.	文件已更改，請重新開啟“重新命名圖層”。
+	The document name must be text.	文件名稱必須是文字。
+	The document or selected layers changed. Choose Duplicate Layer again.	文件或所選圖層已更改，請重新選擇“複製圖層”。
+	The document this question was about is no longer the active document, so nothing was cropped.	詢問所涉及的文件已不再是活動文件，因此未執行裁剪。
+	The keyboard shortcuts were not saved: {error}	未儲存鍵盤快捷鍵：{error}
+	The object 'Layer "{name}"' is not currently available	當前無法使用物件“圖層 {name}”
+	The picker did not return a data file.	選擇器沒有返回資料檔案。
+	The previous PhotoCraft Nightly session did not finish normally. You can report a problem from About. No diagnostics have been sent.	上次 PhotoCraft 每夜版會話未正常結束。可從“關於”報告問題。尚未傳送診斷資訊。
+	The saved RAW color profile is unavailable. The image opened in Display P3.	已儲存的 RAW 顏色配置檔案不可用。已使用 Display P3 開啟影象。
+	The selected components have no width or height to resize	所選元件沒有可調整的寬度或高度
+	The selected file must be a path or file name.	所選檔案必須是路徑或檔名。
+	The selected path is not valid Unicode.	所選路徑不是有效的 Unicode。
+	The settings file name is not valid text.	設定檔名不是有效文字。
+	The shortcut '{letter}' is already in use by {command}.	快捷鍵“{letter}”已由 {command} 使用。
+	The smart object changed before it could be converted.	智慧物件在轉換前已更改。
+	The spacebar switches to the navigation tools.	按空格鍵切換至導航工具。
+	The system color picker could not open, so the built-in Color Picker is shown.	無法開啟系統拾色器，現顯示內建拾色器。
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	文字圖層“{name}”已隱藏，無法搜尋。跳過隱藏圖層並繼續搜尋嗎？
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	文字圖層“{name}”已鎖定，無法搜尋。跳過鎖定圖層並繼續搜尋嗎？
+	The tool preset changed. Select it again to delete it.	工具預設已更改，請重新選擇後刪除。
+	The value entered is not a valid number.	輸入值不是有效數字。
+	The video layer changed before it could be converted.	影片圖層在轉換前已更改。
+	There are no measurement data points currently enabled for the {source}.	當前未為 {source} 啟用任何測量資料點。
+	There are no options for this HDR Toning method	此 HDR 色調方法沒有選項
+	There is no color to sample at this point in this tile.	此圖塊的該位置沒有可取樣的顏色。
+	This command is unavailable while a Perspective Crop is pending.	透視裁剪待確認時無法使用此命令。
+	This data set encoding is not supported yet.	暫不支援此資料組編碼。
+	This file does not contain Image Processor settings.	此檔案不含影象處理器設定。
+	This key is free, but an action can be given it too, and then the action runs instead of this command.	此鍵尚未使用。如果將它分配給動作，按鍵時將改為執行動作。
+	This layer uses a font that is not installed.	此圖層使用了尚未安裝的字型。
+	This selection isn't available in Quick Mask mode. Leave Quick Mask first.	快速蒙版模式下無法使用此選區，請先退出快速蒙版。
+	This shape can't be created	無法建立此形狀
+	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.	此步驟使用上次的內容識別填充設定，但未儲存自定義取樣區域。請先在內容識別填充中使用自動或矩形取樣填充一次，再重新播放。
+	This tool has no options.	此工具沒有選項。
+	Tip	筆尖
+	Tip cell	筆尖單元格
+	Title	標題
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	更改快捷鍵時，請選擇要更改的集合或用“新建集合”建立副本。單擊命令的快捷鍵，按下所需按鍵，再按“接受”或 Enter。單擊“確定”儲存集合。
+	Toggle the Brush Settings panel	切換畫筆設定面板
+	Toggle the Clone Source panel	切換仿製源面板
+	Tool Preset Picker	工具預設選擇器
+	Transforming a video layer requires converting it to a smart object layer.	變換影片圖層前需要將其轉換為智慧物件圖層。
+	Transport	播放控制
+	Tree can't draw on this layer because the layer is locked.	圖層已鎖定，無法在此圖層繪製樹木。
+	Trim Layers	修剪圖層
+	Turkish	土耳其語
+	Type editor	文字編輯器
+	Type mask	文字蒙版
+	Type transform	文字變換
+	Ukrainian	烏克蘭語
+	Urdu	烏爾都語
+	Use Auto-Spacing	使用自動間距
+	Use Filename as Caption	使用檔名作為說明
+	Use First Column For Data Set Names	將第一列用作資料組名稱
+	Use Legacy Channel Shortcuts	使用舊版通道快捷鍵
+	Use Legacy Undo Shortcuts	使用舊版撤銷快捷鍵
+	Use Open Documents	使用開啟的文件
+	Use merged data to determine areas to erase	使用合併資料確定要擦除的區域
+	Use previous layer to create clipping mask	使用上一圖層建立剪貼蒙版
+	Use sidecars, write only on Done	使用附屬檔案，僅在完成時寫入
+	Use the mouse to create a new custom Frame	用滑鼠新建自定義框架
+	Use the mouse to create a new elliptical Frame	用滑鼠新建橢圓形框架
+	Use the mouse to create a new polygonal Frame	用滑鼠新建多邊形框架
+	Use the mouse to create a new rectangular Frame	用滑鼠新建矩形框架
+	Use the mouse to create a new triangular Frame	用滑鼠新建三角形框架
+	Use transparency when blending patch	混合修補區域時使用透明度
+	Using the first column for data set names is not supported yet.	暫不支援將第一列用作資料組名稱。
+	Vietnamese	越南語
+	View previous state	檢視上一狀態
+	Vignette	暗角
+	Vignette Removal	移除暗角
+	Visible Layers Only	僅可見圖層
+	WIA Support	WIA 支援
+	Wait for the Actions library to load.	請等待動作庫載入完成。
+	Waiting removals	待移除專案
+	Western	西文
+	Whether to show inactive Artboard guides	是否顯示非活動畫板參考線
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	平滑使筆畫滯後於指標時，顯示連線筆畫與指標的線條。
+	White balance	白平衡
+	Whole Word Only	僅全字匹配
+	Width (pixels)	寬度（畫素）
+	XML Files (*.xml)	XML 檔案 (*.xml)
+	Yellow Filter	黃色濾鏡
+	You must choose a destination folder.	必須選擇目標資料夾。
+	You must choose a source folder.	必須選擇原始檔夾。
+	You must save to at least one file type.	必須至少儲存為一種檔案型別。
+	[Select Image Folder]	[選擇影象資料夾]
+	a Type Path takes no pasted components	文字路徑不接受貼上的元件
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	智慧物件內容正在編輯，請先關閉內容文件再轉換（如需保留更改，請先儲存）
+	art history brush	歷史記錄藝術畫筆
+	black	黑色
+	clone stamp tool	仿製圖章工具
+	couldn't read the file	無法讀取檔案
+	f-Stop:	光圈值：
+	healing brush	修復畫筆
+	it was not opened from a file	並非從檔案開啟
+	magic eraser	魔術橡皮擦
+	no destination document	沒有目標文件
+	no document open	沒有開啟的文件
+	no path components are selected	未選擇路徑元件
+	none	無
+	not a Contact Sheet II settings file	不是聯絡表 II 設定檔案
+	paint bucket	油漆桶
+	pen tool	鋼筆工具
+	pixels/cm	畫素/釐米
+	pixels/inch	畫素/英寸
+	px	畫素
+	spot healing brush	汙點修復畫筆
+	the active layer's path is locked or hidden	活動圖層的路徑已鎖定或隱藏
+	the document has only the Background layer	文件只有背景圖層
+	the layer is locked	圖層已鎖定
+	the layer is locked, so Content-Aware Fill cannot fill it	圖層已鎖定，無法進行內容識別填充
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	圖層所在組已鎖定，內容識別填充無法向其中新增圖層
+	this system has no trash	此係統沒有廢紙簍
+	too large	過大
+	white	白色
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{char} 不是有效快捷鍵。工具快捷鍵只能使用 A-Z。
+	{count} stored slices past the first {max} were ignored	已忽略前 {max} 個切片之後的 {count} 個已儲存切片
+	{file} is not a gradient library (.grd)	{file} 不是漸變庫 (.grd)
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} 不是有效快捷鍵。選單命令快捷鍵必須包含 Ctrl 或功能鍵，也可同時包含兩者。
+	{name} ({w} by {h} pixels)	{name}（{w} × {h} 畫素）
+	{name} ({w} by {h} pixels, {mode} mode)	{name}（{w} × {h} 畫素，{mode} 模式）
+	{name} could not be read as an ICC profile: {error}	無法將 {name} 讀取為 ICC 配置檔案：{error}
+	{name} is not a device link profile.	{name} 不是裝置連結配置檔案。
+	{name} is not an abstract profile.	{name} 不是抽象配置檔案。
+	{name} moved to {group}, position {position}.	{name} 已移至 {group}，位置為 {position}。
+	{name} moved to {list}, position {position}.	{name} 已移至 {list}，位置為 {position}。
+	{name}: clip from frame {first} to {last}	{name}：從第 {first} 幀到第 {last} 幀的片段
+	{name}: no clips	{name}：無片段
+	{preset}, {tool}	{preset}，{tool}
+	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	未匯出“{name}”，未找到替換檔案。繼續匯出其餘資料組嗎？

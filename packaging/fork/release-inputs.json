@@ -2,12 +2,12 @@
   "repository": "frangled123/photocraft",
   "command": "photocraft",
   "app": "Iride",
-  "version": "0.23.2",
-  "baseline": "09823a2283f6c2cacaed632e55fa2a953f6989a2",
-  "upstream": "e052eabf4be74612725400955d184f85d208c0f0",
-  "rust": "1.95.0",
+  "version": "0.24.7",
+  "baseline": "b1374ccc7884558bdcfc13949bb8a108fcf19617",
+  "upstream": "7713187ab9b781bbea5d4547bf290c36f0c7a7ad",
+  "rust": "1.100.0",
   "fonts": "b076417b5880bd4154bd22f00695b1d28c6bea83",
-  "i18n": "e02939ef009218e81c44e8ec001fbb7603461de4",
+  "i18n": "e56d26244bbac099bfd42e23fb12f78a4be418a7",
   "artwork": [
     {
       "path": "assets/app-icon/Iride.icon/Assets/ribbon-dark.svg",

@@ -33,6 +33,12 @@ if '--release' in sys.argv:
     assert not git('status', '--porcelain', '--untracked-files=no'), 'modified release source'
     for sha in (spec['upstream'], spec['baseline']):
         subprocess.run(['git', 'merge-base', '--is-ancestor', sha, 'HEAD'], check=True)
+    previous = json.loads(git('show', spec['baseline']+':packaging/fork/release-inputs.json'))
+    assert previous['artwork'] == spec['artwork'], 'approved artwork differs from the previous release'
+    for entry in previous['artwork']:
+        for ref in (spec['baseline'], 'HEAD'):
+            assert git('ls-tree', ref, '--', entry['path']).split()[:3] == [entry['mode'], 'blob', entry['sha']]
+assert (root/'craft-i18n.rev').read_text().strip() == spec['i18n']
 for entry in spec['artwork']:
     path = root/entry['path']
     content = path.read_bytes()

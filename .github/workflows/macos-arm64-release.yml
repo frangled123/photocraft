@@ -63,8 +63,8 @@ jobs:
       - name: Install pinned Rust and verified public inputs
         id: inputs
         run: |
-          rustup toolchain install 1.95.0 --profile minimal --component rustfmt
-          rustup default 1.95.0
+          rustup toolchain install 1.100.0 --profile minimal --component rustfmt
+          rustup default 1.100.0
           rustup target add aarch64-apple-darwin
           python3 packaging/fork/prepare-inputs.py "$RUNNER_TEMP/fork-inputs" 2>&1 | tee "$RUNNER_TEMP/fork-public-inputs.log"
       - name: Check formatting and embedded translations
@@ -74,7 +74,7 @@ jobs:
           cargo fmt --all -- --check 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
           cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib i18n:: 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
           cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib brand 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
-          cargo test --locked --release --target aarch64-apple-darwin -p photocraft --features heif --test mac_menu_appkit 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
+          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib native_menu:: 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
       - name: Build thin ARM application and CLI, with ad-hoc signatures
         id: build
         run: packaging/macos/build-arm-local.sh 2>&1 | tee "$RUNNER_TEMP/fork-public-build.log"

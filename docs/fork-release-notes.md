@@ -1,11 +1,13 @@
-# Iride 0.23.2
+# Iride 0.24.7
 
-合入上游的智能对象调整、Camera Raw 性能、画笔与修复工具、矢量路径及形状操作改进，并包含 Affinity/PSD 等导入、批处理，以及 CMYK 色彩配置下合并图层和栅格化的修复。迁移至固定版本 craft-i18n，保留原生菜单汉化，补充新增工具、对话框、提示和批处理复数文案。
+改进画笔与修补工具、文字图层缩放、批处理和原生菜单，修复 PSD 分辨率读取及色相与饱和度智能滤镜导出问题。
 
-保留独立分支的原创色带图标、原生深浅色/系统着色、旧系统 ICNS、透明三色色带共用 Logo、原作者与贡献者记录。应用名称为 Iride，自动更新与源码指向 `frangled123/photocraft`；命令名和文件格式保持兼容。支持 35 种界面语言（含英语）。
+本版合入 [上游 photocraft](https://github.com/storytold/photocraft/commit/7713187ab9b781bbea5d4547bf290c36f0c7a7ad)，保留色带图标和三色共用标志，更新简体和繁体中文。界面可自动跟随系统语言，也可在设置中指定。本项目为独立维护的 Apple Silicon 版本，原作者与贡献者的署名和许可随包提供。
 
-采用公开仓库的标准 macOS ARM runner 实际编译，目标为 `aarch64-apple-darwin`。DMG 与 CLI ZIP 使用 ad-hoc 签名，未公证；macOS 可能要求在系统设置中确认“仍要打开”。附件提供 `SHA256SUMS.txt`。发布流程核验所有随附 Mach-O 的单 ARM 架构、严格签名、版本与源码提交、原生图标、许可证和上传后的实际字节。
+## 手动升级
 
-固定构建输入与逐文件图稿清单见 `packaging/fork/release-inputs.json`。上游历史通过合并保留，具体提交及本次构建运行链接见下方。
+1. 下载 `iride-0.24.7-macos-aarch64.dmg` 和 `SHA256SUMS.txt`，在下载目录运行 `shasum -a 256 iride-0.24.7-macos-aarch64.dmg`，核对同名文件的摘要。
+2. 保存文档并退出 Iride。打开 DMG，将 Iride.app 拖入“应用程序”，确认替换旧版，再推出磁盘映像。
+3. 从“应用程序”启动，打开“关于”核对 0.24.7。本版本采用 ad-hoc 签名，未经 Apple 公证。若系统拦截，请先确认下载来源和摘要，再按 macOS“系统设置 → 隐私与安全性”中的提示选择“仍要打开”。
 
-测试范围、Linux GUI 抽查及跳过项见仓库的 `docs/fork-validation.md`。
+旧版安装器会核验上游 Apple Team ID，无法用它自动替换此独立签名包。更新检查和源代码均指向 [本分支](https://github.com/frangled123/photocraft/tree/macos-arm64)。保留原有文档格式和 `photocraft-cli` 命令。
