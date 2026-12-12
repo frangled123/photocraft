@@ -10,17 +10,28 @@ fn pingfang() -> Option<Vec<u8>> {
         return Some(bytes);
     }
     // Newer systems install the collection as a MobileAsset.
-    for folder in fs::read_dir("/System/Library/AssetsV2").ok()?.flatten() {
-        if !folder.file_name().to_string_lossy().starts_with("com_apple_MobileAsset_Font") {
-            continue;
-        }
-        let Ok(assets) = fs::read_dir(folder.path()) else { continue };
-        for asset in assets.flatten() {
-            if let Ok(bytes) = fs::read(asset.path().join("AssetData/PingFang.ttc")) {
-                return Some(bytes);
+    for root in ["/System/Library/AssetsV2/PreinstalledAssetsV2/InstallWithOs", "/System/Library/AssetsV2"] {
+        let Ok(entries) = fs::read_dir(root) else { continue };
+        for folder in entries.flatten() {
+            if !folder.file_name().to_string_lossy().starts_with("com_apple_MobileAsset_Font") {
+                continue;
+            }
+            let Ok(assets) = fs::read_dir(folder.path()) else { continue };
+            for asset in assets.flatten() {
+                if let Ok(bytes) = fs::read(asset.path().join("AssetData/PingFang.ttc")) {
+                    return Some(bytes);
+                }
             }
         }
     }
+    // Ask Core Text via the same font index as the framework if Apple relocates the asset.
+    #[cfg(target_os = "macos")]
+    {
+        let family = fontique::Collection::default().family_by_name("PingFang SC")?;
+        let blob = family.fonts().iter().find_map(|face| face.load(None))?;
+        return Some(blob.as_ref().to_vec());
+    }
+    #[cfg(not(target_os = "macos"))]
     None
 }
 
@@ -85,9 +96,8 @@ fn macos_interface_fonts() {
             eprintln!("{language} {style} {:?}", chain.iter().take(3).collect::<Vec<_>>());
             if cfg!(target_os = "macos") {
                 assert!(chain[0].starts_with(&format!("SFNS-{style}")));
-                if HAN.get_or_init(pingfang).is_some() {
-                    assert!(chain[1].starts_with(&format!("PingFang{expected}-{style}")));
-                }
+                assert!(HAN.get_or_init(pingfang).is_some(), "macOS PingFang collection unavailable");
+                assert!(chain[1].starts_with(&format!("PingFang{expected}-{style}")));
             } else {
                 assert!(!chain.iter().any(|s| s.starts_with("SFNS-")));
             }

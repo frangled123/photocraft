@@ -77,6 +77,7 @@ robius-share = "=0.3.0"
 
 # Safe physical display dimensions for View > Actual Size. Both are already in the lockfile.
 [target.'cfg(target_os = "macos")'.dependencies]
+fontique = "0.11.1"
 skrifa = "0.44"
 core-graphics = "=0.23.2"
 
