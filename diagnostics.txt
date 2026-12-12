@@ -1,0 +1,187 @@
+fork-public-build.log
+   Compiling anstyle-parse v1.0.0
+   Compiling darling_macro v0.24.1
+   Compiling winresource v0.1.34
+   Compiling mio v1.2.4
+   Compiling socket2 v0.6.5
+   Compiling ref-cast-impl v1.0.27
+   Compiling tokio-macros v2.7.2
+   Compiling serde_derive_internals v0.30.0
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstyle v1.0.14
+   Compiling anstyle-query v1.1.5
+   Compiling colorchoice v1.0.5
+   Compiling anstream v1.0.0
+   Compiling winit v0.30.13 (https://github.com/storytold/winit.git?rev=3fd7ae64762f82a73b78bd24f453f82c4291067d#3fd7ae64)
+   Compiling photocraft-engine-paint v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/engine-paint)
+   Compiling photocraft-engine-vector v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/engine-vector)
+   Compiling schemars_derive v1.2.3
+   Compiling tokio v1.54.1
+   Compiling darling v0.24.1
+   Compiling futures-executor v0.3.34
+   Compiling accesskit_consumer v0.39.2
+   Compiling cap-std v4.0.3
+   Compiling dyn-clone v1.0.20
+   Compiling rmcp v3.9.0
+   Compiling clap_lex v1.1.1
+   Compiling heck v0.5.0
+   Compiling clap_derive v4.6.7
+   Compiling clap_builder v4.6.7
+   Compiling schemars v1.2.3
+   Compiling accesskit_macos v0.27.2
+   Compiling futures v0.3.34
+   Compiling rmcp-macros v3.9.0
+   Compiling tokio-util v0.7.20
+   Compiling photocraft-engine v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/engine)
+   Compiling photocraft-gpu v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/gpu)
+   Compiling pastey v0.2.3
+   Compiling accesskit_winit v0.34.2
+   Compiling clap v4.6.7
+   Compiling arboard v3.7.0
+   Compiling egui-wgpu v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling egui-winit v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling photocraft-automation v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/automation)
+   Compiling photocraft-cli v0.24.8 (/Users/runner/work/photocraft/photocraft/apps/photocraft-cli)
+   Compiling photocraft-ui-egui v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/ui-egui)
+   Compiling egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling eframe v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)
+   Compiling photocraft v0.24.8 (/Users/runner/work/photocraft/photocraft/apps/photocraft)
+   Compiling block v0.1.6
+   Compiling core-graphics2 v0.6.1
+   Compiling craft-tablet v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)
+   Compiling fmv-macos-events v0.1.0
+   Compiling craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)
+error[E0425]: cannot find function `prefs_file` in module `crate::services`
+  --> apps/photocraft/src/startup_report.rs:61:34
+   |
+61 |     let prefs = crate::services::prefs_file().and_then(|path| {
+   |                                  ^^^^^^^^^^ not found in `crate::services`
+
+For more information about this error, try `rustc --explain E0425`.
+error: could not compile `photocraft` (bin "photocraft") due to 1 previous error
+
+fork-public-inputs.log
+From https://github.com/storytold/craft-fonts
+ * branch            b076417b5880bd4154bd22f00695b1d28c6bea83 -> FETCH_HEAD
+HEAD is now at b076417 Add verified Devanagari fallback for Hindi UI text
+From https://github.com/storytold/craft-i18n
+ * branch            e56d26244bbac099bfd42e23fb12f78a4be418a7 -> FETCH_HEAD
+HEAD is now at e56d262 Merge pull request #211 from FredApps/fix/artcraft-word-feature-names-20261108
+Verified pinned inputs and 14 font files with OFL notices
+
+fork-public-interface-fonts.log
+warning: unused workspace dependency `arc-swap`
+  --> Cargo.toml:95:1
+   |
+95 | arc-swap = "1"
+   | ^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `arc-swap`
+warning: unused workspace dependency `craft-heif`
+  --> Cargo.toml:60:1
+   |
+60 | craft-heif = { git = "https://github.com/storytold/craft-libs", rev = "fe49a1892664a8a289088983a46a62cccb75149a" }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `craft-heif`
+warning: unused workspace dependency `craft-jpeg`
+  --> Cargo.toml:64:1
+   |
+64 | craft-jpeg = { git = "https://github.com/storytold/craft-libs", rev = "fe49a1892664a8a289088983a46a62cccb75149a" }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `craft-jpeg`
+warning: workspace (manifest) generated 3 warnings
+warning: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+warning: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+warning: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+warning: patch `hayro-cmap v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)` was not used in the crate graph
+warning: patch `hayro-postscript v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)` was not used in the crate graph
+warning: patch `krilla v0.8.2 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+   Compiling photocraft-ui-egui v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/ui-egui)
+warning: linker stderr: ld: __eh_frame section too large (max 16MB) to encode dwarf unwind offsets in compact unwind table, performance of exception handling might be affected
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `photocraft-ui-egui` (lib test) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 22m 50s
+     Running unittests src/lib.rs (target/aarch64-apple-darwin/release/build/photocraft-ui-egui/5efe08642c0dbf03/out/photocraft_ui_egui-5efe08642c0dbf03)
+
+running 1 test
+zh-hans Regular ["SFNS-Regular", "Inter", "Noto Sans CJK SC Regular"]
+zh-hans Semibold ["SFNS-Semibold", "Inter-SemiBold", "Inter"]
+zh-hant Regular ["SFNS-Regular", "Inter", "Noto Sans CJK SC Regular"]
+zh-hant Semibold ["SFNS-Semibold", "Inter-SemiBold", "Inter"]
+en Regular ["SFNS-Regular", "Inter", "Shippori Mincho Regular"]
+en Semibold ["SFNS-Semibold", "Inter-SemiBold", "Inter"]
+test macos_ui_fonts::macos_interface_fonts ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8577 filtered out; finished in 0.14s
+
+
+fork-public-translations.log
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 8571 filtered out; finished in 0.02s
+
+warning: unused workspace dependency `arc-swap`
+  --> Cargo.toml:95:1
+   |
+95 | arc-swap = "1"
+   | ^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `arc-swap`
+warning: unused workspace dependency `craft-heif`
+  --> Cargo.toml:60:1
+   |
+60 | craft-heif = { git = "https://github.com/storytold/craft-libs", rev = "fe49a1892664a8a289088983a46a62cccb75149a" }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `craft-heif`
+warning: unused workspace dependency `craft-jpeg`
+  --> Cargo.toml:64:1
+   |
+64 | craft-jpeg = { git = "https://github.com/storytold/craft-libs", rev = "fe49a1892664a8a289088983a46a62cccb75149a" }
+   | ^^^^^^^^^^
+   |
+help: consider removing the workspace dependency `craft-jpeg`
+warning: workspace (manifest) generated 3 warnings
+warning: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+warning: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+warning: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff#c4550042)` was not used in the crate graph
+warning: patch `hayro-cmap v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)` was not used in the crate graph
+warning: patch `hayro-postscript v0.1.0 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)` was not used in the crate graph
+warning: patch `krilla v0.8.2 (https://github.com/storytold/craft-libs?rev=fe49a1892664a8a289088983a46a62cccb75149a#fe49a189)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+   Compiling photocraft-ui-egui v0.24.8 (/Users/runner/work/photocraft/photocraft/crates/ui-egui)
+warning: linker stderr: ld: __eh_frame section too large (max 16MB) to encode dwarf unwind offsets in compact unwind table, performance of exception handling might be affected
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `photocraft-ui-egui` (lib test) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 27m 08s
+     Running unittests src/lib.rs (target/aarch64-apple-darwin/release/build/photocraft-ui-egui/5efe08642c0dbf03/out/photocraft_ui_egui-5efe08642c0dbf03)
+
+running 11 tests
+test menus::native_menu::tests::an_open_dialog_blocks_menu_clicks_except_view_navigation ... ok
+test menus::native_menu::tests::help_search_lists_each_open_document_once ... ok
+test menus::native_menu::tests::cut_selected_type_from_native_menu_matches_keyboard_cut ... ok
+test menus::native_menu::tests::opening_or_closing_a_workspace_without_input_rebuilds_the_menus ... ok
+test menus::native_menu::tests::the_app_menu_switches_the_ui_language ... ok
+test menus::native_menu::tests::the_mac_model_lists_each_standard_item_once ... ok
+test menus::native_menu::tests::the_menu_state_follows_the_preferences_the_rows_show ... ok
+test menus::native_menu::tests::copy_and_paste_type_from_native_menu ... ok
+test menus::native_menu::tests::themes_move_to_the_app_menus_appearance ... ok
+test menus::native_menu::tests::native_cut_without_type_edit_keeps_pixel_clipboard_behavior ... ok
+test menus::native_menu::tests::the_task_bar_tick_follows_the_bar_hidden_without_a_menu_click ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 8567 filtered out; finished in 4.45s
+
