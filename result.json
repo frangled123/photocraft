@@ -1,38 +1,13 @@
 {
   "repository": "frangled123/photocraft",
-  "source_sha": "0ff10664551b1d1fe22407c60353023439f3a8c3",
-  "version": "0.24.7",
-  "trigger": "refs/tags/fork-release/v0.24.7-attempt.1",
-  "status": "failure",
-  "run_id": "48957262881",
+  "source_sha": "d6826221d941d4c1db3007f1be91677ee964df72",
+  "version": "0.24.8",
+  "trigger": "refs/tags/fork-release/v0.24.8-attempt.1",
+  "status": "running",
+  "run_id": "48963377237",
   "run_attempt": "1",
-  "run_url": "https://github.com/frangled123/photocraft/actions/runs/48957262881",
-  "updated_utc": "2026-12-12T10:20:44.343470+00:00",
-  "steps": {
-    "source": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "inputs": {
-      "outcome": "success",
-      "conclusion": "success"
-    },
-    "translations": {
-      "outcome": "failure",
-      "conclusion": "failure"
-    },
-    "build": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    },
-    "packages": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    },
-    "release": {
-      "outcome": "skipped",
-      "conclusion": "skipped"
-    }
-  },
+  "run_url": "https://github.com/frangled123/photocraft/actions/runs/48963377237",
+  "updated_utc": "2026-12-12T10:29:28.994778+00:00",
+  "steps": {},
   "assets": []
 }
