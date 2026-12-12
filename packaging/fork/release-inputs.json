@@ -2,7 +2,7 @@
   "repository": "frangled123/photocraft",
   "command": "photocraft",
   "app": "Iride",
-  "version": "0.24.7",
+  "version": "0.24.8",
   "baseline": "b1374ccc7884558bdcfc13949bb8a108fcf19617",
   "upstream": "7713187ab9b781bbea5d4547bf290c36f0c7a7ad",
   "rust": "1.100.0",

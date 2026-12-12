@@ -27,6 +27,13 @@ for file in source_files:
             keys.add(json.loads(match.group(1)))
         except ValueError:
             continue
+# Shared shell and dialog labels live in craft-libs, beyond this repository's literal scan.
+keys.update({
+    "Last Opened", "Pin Folder…", "Pin the folders you open often.", "Created",
+    "Version {version}", "Contributors", "Check Now", "Release Notes",
+    "The update check failed.", "Couldn't install: {error}", "Search settings",
+    "The update could not be installed: {reason}",
+})
 def unescape(text):
     return re.sub(r'\\([nt\\])', lambda m: {'n': '\n', 't': '\t', '\\': '\\'}[m[1]], text)
 

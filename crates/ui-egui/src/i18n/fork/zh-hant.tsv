@@ -1182,3 +1182,298 @@
 	{name}: no clips	{name}：無片段
 	{preset}, {tool}	{preset}，{tool}
 	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	未匯出“{name}”，未找到替換檔案。繼續匯出其餘資料組嗎？
+# Shared interface controls, dialogs, settings and update notices.
+	  ·  Proxy preview	  ·  代理預覽
+	  ·  {count} colors	  ·  {count} 種顏色
+	+Bin	新增資源
+	+LOC	新增行
+	1 bit	1 位
+	2-Up	雙聯
+	32 bit	32 位
+	4-Up	四聯
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}：{prs}，{commits}，程式碼行 +{added} / −{deleted}（淨變化 {delta}），二進位制資源 +{binAdded} / −{binDeleted}，{first} 至 {last}
+	About system details	關於系統詳細資訊
+	Add a size	新增尺寸
+	Advanced Options	高階選項
+	All Tools	所有工具
+	All releases are listed at	所有版本均列於
+	Anti-aliasing	抗鋸齒
+	Apply the mask to the layer before removing it?	移除前將蒙版應用到圖層嗎？
+	Art Optimized	圖稿最佳化
+	Assign profile:	指定配置檔案：
+	At most 256 document presets can be saved	最多可儲存 256 個文件預設
+	Auto Select GIF/JPEG	自動選擇 GIF/JPEG
+	Auto-Collapse Iconic Panels	自動摺疊圖示面板
+	Bits/Pixel	位/畫素
+	Black-White	黑白
+	Blank Document Presets	空白文件預設
+	Blank Document Presets ({n})	空白文件預設（{n}）
+	Cancel Optimize	取消最佳化
+	Cannot auto-update this installation type. Please download manually.	此安裝型別不支援自動更新。請手動下載 DMG 升級。
+	Check Again	重新檢查
+	Check Now	立即檢查
+	Check for Updates	檢查更新
+	Checking for updates…	正在檢查更新…
+	Choose	選擇
+	Choose Color…	選擇顏色…
+	Choose a Folder	選擇資料夾
+	Choose a folder to load	選擇要載入的資料夾
+	Clear search	清除搜尋
+	Clip to Artboard	裁剪到畫板
+	Closest found: {size} for a target of {target}	最接近的大小為 {size}，目標為 {target}
+	Collapse to Icons	摺疊為圖示
+	Color Models	顏色模型
+	Color Picker (Background Color)	拾色器（背景色）
+	Color Picker (Foreground Color)	拾色器（前景色）
+	Color Table Menu	顏色表選單
+	Color model: {model}	顏色模型：{model}
+	Commands	命令
+	Confirm	確認
+	Constrain Proportions	約束比例
+	Couldn't get the list of languages: {error}	無法獲取語言列表：{error}
+	Couldn't install: {error}	無法安裝：{error}
+	Couldn't save preferences: {error}. Retrying…	無法儲存偏好設定：{error}。正在重試…
+	Couldn't send the report. Try again.	無法傳送報告。請重試。
+	Couldn't turn on downloading: {error}	無法啟用下載：{error}
+	Created	建立時間
+	Current Settings	當前設定
+	Current Slice	當前切片
+	Damaged file	檔案已損壞
+	Default Size	預設尺寸
+	Default {app} Size	{app} 預設尺寸
+	Delete Color	刪除顏色
+	Delete mask	刪除蒙版
+	Delete {name}?	刪除 {name} 嗎？
+	Delete {things}? {names}	刪除 {things} 嗎？{names}
+	Desired File Size (K)	目標檔案大小（K）
+	Document Name	文件名稱
+	Document Tabs	文件標籤頁
+	Don't Color Manage	不進行色彩管理
+	Drag to pan · {modifier}+scroll to zoom · Double-click to fit	拖動平移 · {modifier}+滾動縮放 · 雙擊以適應視窗
+	Drag tools to or from the toolbar.	拖動工具以新增到工具欄或從中移除。
+	Drawer Menu	抽屜選單
+	Each Slice	每個切片
+	Efficiency: {value}	效率：{value}
+	Escape	Esc
+	Expand Panels	展開面板
+	Export Preset	匯出預設
+	Export size must be within 1–300,000 pixels	匯出尺寸必須在 1 至 300,000 畫素之間
+	Exporting several sizes at once needs a folder, which this build can't write to; export one size at a time	同時匯出多個尺寸需要寫入資料夾，此構建不支援。請逐個匯出。
+	Field shows	欄位顯示
+	File changed	檔案已更改
+	File name	檔名
+	File type	檔案型別
+	File type: {type}	檔案型別：{type}
+	Files and folders	檔案和資料夾
+	Files you open show here.	開啟的檔案會顯示在這裡。
+	Folder path	資料夾路徑
+	Folder unavailable	資料夾不可用
+	Get Language Pack	獲取語言包
+	Getting the list of languages…	正在獲取語言列表…
+	GitHub's request limit was reached. Try again later.	已達到 GitHub 請求上限，請稍後重試。
+	HTML and Images	HTML 和影象
+	Height Unit	高度單位
+	Hex color	十六進位制顏色
+	Hide password	隱藏密碼
+	Hold {chord}	按住 {chord}
+	In toolbar	工具欄中
+	Include system details	包含系統詳細資訊
+	Install ({size})	安裝（{size}）
+	Installing…	正在安裝…
+	Installing… {percent}	正在安裝… {percent}
+	Issue type	問題型別
+	Last Opened	上次開啟
+	Leave both fields empty to remove the password.	兩個欄位均留空可移除密碼。
+	License	許可證
+	Licenses	許可證
+	Lock Colors	鎖定顏色
+	Looking for files…	正在查詢檔案…
+	Lossy	有失真
+	Map Colors to Transparent	將顏色對映為透明
+	Matte color	雜邊顏色
+	Maximize Frame	最大化幀
+	Menu	選單
+	Menu bar	選單欄
+	Missing Profile	缺少配置檔案
+	Move Panel To	移動面板到
+	New Preset	新建預設
+	New color	新顏色
+	No files	沒有檔案
+	No items to show.	沒有可顯示的專案。
+	Not Now	暫不
+	Note	附註
+	On toolbar	工具欄上
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	只有你能啟用下載，請親自點選按鈕。啟用後智慧體即可安裝。
+	Open Anyway	仍要開啟
+	Optimize to File Size…	最佳化到檔案大小…
+	Optimized to {size} for a target of {target}	已最佳化為 {size}，目標為 {target}
+	Order: Hue	排序：色相
+	Order: Luminance	排序：亮度
+	Order: Popularity	排序：使用頻率
+	Order: Unsorted	排序：無序
+	Page Down	下一屏
+	Page Up	上一屏
+	Part of	隸屬於
+	Password required	需要密碼
+	Password strength	密碼強度
+	Password-protected	受密碼保護
+	Permissions password	許可權密碼
+	Pin Folder…	固定資料夾…
+	Pin the folders you open often.	在這裡固定常用資料夾。
+	Pinned Folders	已固定的資料夾
+	Pinned folder	已固定的資料夾
+	Preferences can't be saved	無法儲存偏好設定
+	Preferences saved	偏好設定已儲存
+	Preferences were reset; the unreadable file was kept as {path}.	已重置偏好設定，無法讀取的檔案已保留為 {path}。
+	Preferences won't be saved: {reason}	偏好設定不會儲存：{reason}
+	Preset Categories	預設類別
+	Preset Details	預設詳細資訊
+	Prev	上一個
+	Preview in Browser	在瀏覽器中預覽
+	Re-type Password	重新輸入密碼
+	Reading the folder…	正在讀取資料夾…
+	Recent file	最近使用的檔案
+	Recording	錄製中
+	Recover Unsaved Work	恢復未儲存的工作
+	Release Notes	發行說明
+	Remove size {n}	移除尺寸 {n}
+	Replace file	替換檔案
+	Replace it with this document, or cancel and use Save As to keep both.	用此文件替換，或取消並使用“另存為”以保留兩者。
+	Report a Bug	報告問題
+	Report sent. Thank you!	報告已傳送。謝謝！
+	Reset to default	重置為預設值
+	Reset to default: {value}	重置為預設值：{value}
+	Resolution Unit	解析度單位
+	Restart to Update	重新啟動以更新
+	Restore Generated Table	恢復生成的顏色表
+	Restore current color	恢復當前顏色
+	Sample color from the screen	從螢幕取色
+	Save Document Preset	儲存文件預設
+	Save Preset	儲存預設
+	Save and Update	儲存並更新
+	Save for Web (Legacy)	儲存為 Web 所用格式（舊版）
+	Saved Presets	已儲存的預設
+	Saved {n}	已儲存 {n}
+	Saving your work…	正在儲存工作…
+	Scale All	全部縮放
+	Scale must be within 1–1000 percent	縮放比例必須在 1% 至 1000% 之間
+	Scratch: {used}/{available}	暫存：{used}/{available}
+	Search Tools	搜尋工具
+	Search menus	搜尋選單
+	Search settings	搜尋設定
+	Send Report	傳送報告
+	Sending report…	正在傳送報告…
+	Set Password	設定密碼
+	Shades of gray	灰階
+	Shares your OS and version, CPU, memory, and available graphics and frame timing details.	分享作業系統及其版本、CPU、記憶體，以及可用的圖形和幀計時資訊。
+	Shift to Web Palette	移至 Web 調色盤
+	Show less	收起
+	Show more	顯示更多
+	Show password	顯示密碼
+	Show the whole path	顯示完整路徑
+	Showing the first {count} items.	僅顯示前 {count} 項。
+	Size {n}	尺寸 {n}
+	Some preferences were reset	部分偏好設定已重置
+	Space	空格
+	Square Pixels	方形畫素
+	Standard colors	標準顏色
+	Start With	起始值
+	Strength: {strength}	強度：{strength}
+	Success	成功
+	Suffix	字尾
+	Suffix {n}	字尾 {n}
+	Swatch library	色板庫
+	That password is not correct.	密碼不正確。
+	The app	應用程式
+	The color table is not available because the preview could not be encoded.	無法編碼預覽，顏色表不可用。
+	The display profile can't be read: {reason}	無法讀取顯示器配置檔案：{reason}
+	The name in the save dialog was “{answered}”.	儲存對話方塊中的名稱為“{answered}”。
+	The newest {shown} of {total}	共 {total} 項中的最新 {shown} 項
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	偏好設定檔案中的 {paths} 包含 {app} 無法讀取的值。已將這些設定恢復為預設值，其他偏好設定已載入。
+	The update check failed.	檢查更新失敗。
+	The update could not be installed: {reason}	無法安裝更新：{reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	更新已安裝。關閉 {app} 即可完成，隨後會自動重啟。
+	These settings aren't available yet.	這些設定暫不可用。
+	These settings can't be applied yet.	暫時無法應用這些設定。
+	This folder can't be read: {error}	無法讀取此資料夾：{error}
+	This tool is already on the toolbar, grouped with other tools. To remove it, close this drawer, pick the tool from its group on the toolbar, then reopen the drawer and drag the tool's button into this list.	此工具已和其他工具一起位於工具欄中。要移除它，請關閉此抽屜，從工具欄中的組選擇該工具，然後重新開啟抽屜並將工具按鈕拖入此列表。
+	This tool is already on the toolbar. To remove it, drag it from the toolbar into this list.	此工具已在工具欄上。要移除它，請從工具欄拖入此列表。
+	Timing	計時
+	Timing: {value}	計時：{value}
+	Title Bar	標題欄
+	Type Optimized	文字最佳化
+	Type Password	輸入密碼
+	Unit	單位
+	Unpin	取消固定
+	Unpin {name}	取消固定 {name}
+	Unshift All Colors	取消偏移所有顏色
+	Unshift Colors	撤銷顏色偏移
+	Update and Restart	更新並重新啟動
+	Update available	有可用更新
+	Update checks are turned off in {app}.	{app} 已關閉更新檢查。
+	Update ready. Close {app} to install it.	更新已準備好。關閉 {app} 以安裝。
+	Updates have not been checked yet.	尚未檢查更新。
+	Warning	警告
+	Weak	弱
+	What went wrong?	出了什麼問題？
+	What's New	新功能
+	Width Unit	寬度單位
+	Working	工作中
+	Working: {name}	工作空間：{name}
+	Your Recent Items ({n})	最近使用的專案（{n}）
+	[Unnamed]	[未命名]
+	“{name}” is protected. Enter a password to open it.	“{name}”已受保護。請輸入密碼以開啟。
+	“{profile}” can't be used as a display profile: {reason}	無法將“{profile}”用作顯示器配置檔案：{reason}
+	“{profile}” is a {space} profile, not an RGB profile.	“{profile}”是 {space} 配置檔案，而非 RGB 配置檔案。
+	artboard, canvas	畫板, 畫布
+	background, bg	背景, 底色
+	by {developer}	由 {developer} 開發
+	center, centre	中心, 居中
+	color, colour	顏色, 色彩
+	duplicate, clone	複製, 克隆
+	eyedropper, dropper	吸管, 取色器
+	font, typeface	字型, 字型
+	gray, grey	灰, 灰色
+	grayscale, greyscale	灰度, 灰階
+	image, picture, photo, img, bitmap	影象, 圖片, 照片, 點陣圖
+	opacity, transparency	不透明度, 透明度
+	preferences, settings, prefs	偏好設定, 設定, 首選項
+	reflect, flip	映象, 翻轉
+	remove, delete, erase, clear	移除, 刪除, 擦除, 清除
+	rotate, turn, spin	旋轉, 轉動
+	scale, resize	縮放, 調整大小
+	swatch, palette	色板, 調色盤
+	text, type	文字, 文字
+	trace, vectorize	描摹, 向量化
+	unite, combine	聯合, 合併
+	v{running} to {version}	v{running} 至 {version}
+	zoom, magnify	縮放, 放大
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} 將繼續重試。成功儲存前，關閉應用會丟失偏好設定的更改。
+	{app} updated to {version}.	{app} 已更新至 {version}。
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} 跟隨啟動器選擇的版本，不會自行更新。
+	{app} {running} is the newest version.	{app} {running} 已是最新版本。
+	{app} {version} is available with the latest features and bug fixes.	{app} {version} 已推出，包含新功能和錯誤修復。
+	{app} {version} is available. You have {running}.	{app} {version} 已推出。當前版本為 {running}。
+	{caption}:	{caption}：
+	{label}:	{label}：
+	{name}  ·  {width} × {height} px	{name}  ·  {width} × {height} 畫素
+	{name} wasn't found.	未找到 {name}。
+	{n} match	{n} 項匹配
+	{n} matches	{n} 項匹配
+	{pane}: {first}, {second}	{pane}：{first}、{second}
+	{seconds} sec @ 56.6 Kbps	{seconds} 秒（56.6 Kbps）
+	{seconds} sec @ {speed}	{seconds} 秒（{speed}）
+	{shown} of {n} results. Keep typing to narrow them.	顯示 {n} 個結果中的 {shown} 個。請繼續輸入以縮小範圍。
+	{size} · {mode}, {depth}	{size} · {mode}，{depth}
+	{time} left	剩餘 {time}
+	{title} — Edited	{title} — 已編輯
+	{tone}: {text}	{tone}：{text}
+	{tone}: {text} ({detail})	{tone}：{text}（{detail}）
+	{width} x {height} ({resolution} ppi)	{width} x {height}（{resolution} ppi）
+	{width} × {height} px	{width} × {height} 畫素
+	ΔLOC	淨增行
+	“{name}” has damaged data. Open it anyway?	“{name}”中有損壞的資料。仍要開啟嗎？
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.	“{name}”有上次執行時未儲存的更改，自動儲存於 {age}。
+	“{name}” was changed by another app after it was opened or saved here.	在此處開啟或儲存後，“{name}”已被其他應用更改。
+	↑↓ navigate  Enter run  Esc close	↑↓ 導航  Enter 執行  Esc 關閉
+	−LOC	刪除行
