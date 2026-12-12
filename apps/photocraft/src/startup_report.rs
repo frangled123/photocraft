@@ -55,15 +55,8 @@ pub fn text(error: &str, renderer: &str, note: Option<&str>, version: &str, log:
 /// repainting and the launch was about to fail anyway.
 pub fn show(error: &str, renderer: &str, note: Option<&str>, log: Option<&Path>) {
     use photocraft_ui_egui::i18n;
-    use std::io::Read as _;
-    // Renderer startup can fail before the UI has loaded its language. Read the same preference,
-    // with a bound on malformed settings, and restore this thread's language after the dialog.
-    let prefs = crate::services::prefs_file().and_then(|path| {
-        let mut contents = String::new();
-        std::fs::File::open(path).ok()?.take(1024 * 1024).read_to_string(&mut contents).ok()?;
-        serde_json::from_str::<photocraft_engine::prefs::Preferences>(&contents).ok()
-    });
-    let language = prefs.unwrap_or_default().interface.language;
+    // Use the launcher's read-only settings loader, including legacy JSON migration.
+    let language = crate::services::saved_prefs().prefs.interface.language;
     let _language = i18n::language_scope(i18n::Lang::from_pref(&language));
     let version = photocraft_engine::build_info::long_version();
     let body = text(error, renderer, note, &version, log);

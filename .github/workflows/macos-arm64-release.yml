@@ -72,10 +72,10 @@ jobs:
         run: |
           python3 packaging/fork/audit-i18n.py 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
           cargo fmt --all -- --check 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
-          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib i18n:: 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
-          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib brand 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
-          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib macos_interface_fonts -- --nocapture 2>&1 | tee -a "$RUNNER_TEMP/fork-public-interface-fonts.log"
-          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib native_menu:: 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
+          # Run the same four filters in one test binary to avoid relinking the entire UI for each filter.
+          cargo test --locked --release --target aarch64-apple-darwin -p photocraft-ui-egui --features photocraft-io/heif --lib -- i18n:: brand macos_interface_fonts native_menu:: --show-output 2>&1 | tee -a "$RUNNER_TEMP/fork-public-translations.log"
+          grep -E '^(zh-hans|zh-hant|en) (Regular|Semibold) |macos_ui_fonts::macos_interface_fonts' "$RUNNER_TEMP/fork-public-translations.log" > "$RUNNER_TEMP/fork-public-interface-fonts.log"
+          grep -F 'macos_ui_fonts::macos_interface_fonts ... ok' "$RUNNER_TEMP/fork-public-interface-fonts.log"
       - name: Build thin ARM application and CLI, with ad-hoc signatures
         id: build
         run: packaging/macos/build-arm-local.sh 2>&1 | tee "$RUNNER_TEMP/fork-public-build.log"
