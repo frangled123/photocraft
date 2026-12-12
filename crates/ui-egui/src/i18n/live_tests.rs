@@ -31,6 +31,7 @@ fn saved_language(files: &MemoryFiles) -> Value {
 /// The File menu's translated title in `lang`, as a bare menu bar draws it (its first text). The app's own bar may
 /// follow it with the English access key where the language shows one ("ファイル(F)", #5863), so the tests look for
 /// a drawn text that starts with it.
+#[cfg(not(target_os = "macos"))]
 fn file_title(lang: Lang) -> String {
     with_language(lang, || {
         let app = PhotocraftApp::new(photocraft_engine::Session::new(), Services::default());
@@ -41,6 +42,22 @@ fn file_title(lang: Lang) -> String {
         h.run_steps(2);
         drawn_text(&h).into_iter().next().expect("the bar's first title")
     })
+}
+
+// macOS presents File in the system menu bar, outside the egui paint output.
+// Exercise its native layout on every host and the painted bar where it exists.
+fn file_visible(h: &mut egui_kittest::Harness<'_, Box<PhotocraftApp>>, expected: Lang) -> bool {
+    let ctx = h.state().ctx().clone();
+    let layout = crate::menus::native_menu::laid_out(h.state_mut(), &ctx);
+    let file = layout.bar.menu(craft::menu::MenuRole::File).expect("native File menu");
+    let native = file.title == tr(expected, "File");
+    #[cfg(not(target_os = "macos"))]
+    {
+        let title = file_title(expected);
+        return native && drawn_text(h).iter().any(|text| text.starts_with(&title));
+    }
+    #[cfg(target_os = "macos")]
+    native
 }
 
 fn lang(code: &str) -> Lang {
@@ -90,7 +107,7 @@ fn azerbaijani_draw_after_switching_and_restore_after_restart() {
         h.run_steps(4);
         assert_eq!(current(), lang(code));
         assert_eq!(tr(current(), "File"), file);
-        assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang(code)))));
+        assert!(file_visible(&mut h, lang(code)));
         assert_eq!(saved_language(&files), code);
         h.state_mut().run("prefs.set", json!({"path": "interface.language", "value": "en"})).expect("switch back");
         h.run_steps(4);
@@ -102,10 +119,10 @@ fn azerbaijani_draw_after_switching_and_restore_after_restart() {
         drop(h);
         // The restarted shell, not the old one's drawing language, must bring Azerbaijani back.
         set_current(Lang::EN);
-        let restarted = harness_with_services(services_on(&files));
+        let mut restarted = harness_with_services(services_on(&files));
         assert_eq!(restarted.state().session.prefs().interface.language, code);
         assert_eq!(current(), lang(code));
-        assert!(drawn_text(&restarted).iter().any(|text| text.starts_with(&file_title(lang(code)))));
+        assert!(file_visible(&mut restarted, lang(code)));
     });
 }
 
@@ -236,10 +253,10 @@ fn first_launch_renders_the_system_language_without_overwriting_auto() {
     for (tags, code) in drawn {
         system::with_system_tags(tags, || {
             with_language(Lang::EN, || {
-                let h = harness();
+                let mut h = harness();
                 assert_eq!(h.state().session.prefs().interface.language, "auto");
                 assert_eq!(current(), lang(code), "{tags:?}");
-                assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang(code)))), "first-launch menu: {tags:?}");
+                assert!(file_visible(&mut h, lang(code)), "first-launch menu: {tags:?}");
             });
         });
     }
@@ -264,10 +281,10 @@ fn an_explicit_language_survives_restart_on_a_different_system_language() {
     });
     system::with_system_tags(&["fr-FR"], || {
         with_language(Lang::EN, || {
-            let h = harness_with_services(services_on(&files));
+            let mut h = harness_with_services(services_on(&files));
             assert_eq!(h.state().session.prefs().interface.language, "ko");
             assert_eq!(current(), lang("ko"));
-            assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang("ko")))));
+            assert!(file_visible(&mut h, lang("ko")));
         });
     });
 }
@@ -289,7 +306,7 @@ fn a_control_request_changes_the_drawing_language_in_the_same_frame() {
             h.step();
             assert_eq!(reply.try_recv().expect("response")["ok"], true);
             assert_eq!(current(), lang(code));
-            assert!(drawn_text(&h).iter().any(|text| text.starts_with(&file_title(lang(code)))), "the menu must change in this frame: {code}");
+            assert!(file_visible(&mut h, lang(code)), "the menu must change in this frame: {code}");
             assert!(std::sync::Arc::ptr_eq(&document, &h.state().session.active().expect("document").doc), "switching language must preserve the document");
         }
         assert!(h.state_mut().run("prefs.set", json!({"path": "interface.language", "value": []})).is_err());
@@ -366,7 +383,7 @@ fn preferences_preview_does_not_commit_until_applied_and_survives_reload() {
         assert!(text.iter().any(|text| text == tr(fr, "Appearance")), "the draft language must translate the visible window");
         assert!(text.iter().any(|text| text == tr(fr, "Cancel")), "the window buttons must preview the language too");
         assert!(text.iter().any(|text| text == tr(fr, "OK")), "OK must use the draft language without committing it");
-        assert!(text.iter().any(|text| text == "File"), "the main window keeps its committed language");
+        assert!(file_visible(&mut h, Lang::EN), "the main window keeps its committed language");
         assert_eq!(h.state().session.prefs().interface.language, "auto");
         assert_eq!(current(), Lang::EN, "preview must not leak to the main window");
         // Cancel drops the draft and the preview.
